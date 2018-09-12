@@ -2,6 +2,8 @@
 
 USC is closed so we [met online](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/2)
 
+All apps for this class must have lots of code.
+
 For our next meeting:
 - How will you code your app?
 - How will you deploy it?
