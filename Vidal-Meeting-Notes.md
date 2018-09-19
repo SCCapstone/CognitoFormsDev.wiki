@@ -1,3 +1,8 @@
+### Sep 19, 2018
+
+[Rough Design discussion](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/3)
+
+
 ### Sep 12, 2018
 
 USC is closed so we [met online](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/2)
