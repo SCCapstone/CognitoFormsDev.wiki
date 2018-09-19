@@ -1,2 +1,11 @@
 Logs
 * [Ayla El-Mereebi](https://github.com/SCCapstone/CognitoFormsDev/wiki/Ayla-El-Mereebi's-Personal-Log)
+* [Jake Meisten](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jake-Meisten-Personal-Log)
+* [Jaret Kiser](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jaret-Kiser's-Personal-Log)
+* [Jeffrey Cocklin](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jeffrey-Cocklin's-Personal-Log)
+* [Nicholas Belegrino](https://github.com/SCCapstone/CognitoFormsDev/wiki/Nicholas'-Belegrinos-Personal-Log)
+
+Personas
+* [Beverly, Smith](https://github.com/SCCapstone/CognitoFormsDev/wiki/Beverly,-Smith-Persona)
+* [Namjoon Kim](https://github.com/SCCapstone/CognitoFormsDev/wiki/Namjoon-Kim-Persona)
+
