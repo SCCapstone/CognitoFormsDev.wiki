@@ -8,4 +8,4 @@ Logs
 Personas
 * [Beverly, Smith](https://github.com/SCCapstone/CognitoFormsDev/wiki/Beverly,-Smith-Persona)
 * [Namjoon Kim](https://github.com/SCCapstone/CognitoFormsDev/wiki/Namjoon-Kim-Persona)
-
+* [Katie Johnson](https://github.com/SCCapstone/CognitoFormsDev/wiki/Katie-Johnson-persona)
