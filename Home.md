@@ -4,6 +4,6 @@
 * Captain: Ayla El-Mereebi
 * Editor:
 * Client Representative: Jeffrey Cocklin
-* Tester:
+* Tester:Jake Meisten
 * Researcher:
 * Repo master: Ayla El-Mereebi???
