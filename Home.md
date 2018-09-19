@@ -1,4 +1,4 @@
-# Welcome to the CognitoFormsDev wiki!
+# Welcome to the CognitoFormsDev Wiki!
 [Project Description](https://github.com/SCCapstone/CognitoFormsDev/wiki/Project-Description)
 ## ---Roles---
 * Captain: Ayla El-Mereebi
