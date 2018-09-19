@@ -13,5 +13,32 @@ On a typical day, he spends too much time on social media but when motivated, he
 
 ### Computer use
 
-Namjoon does all coding and work on the 2 computer screens in his office space. Even though most things in the office are digital, he still prefers sticky notes to cover his workspace from time to time when needing to write down quick ideas or reminders.
+Namjoon does all software development and work on the 2 computer screens in his office space. Even though most things in the office are digital, he still prefers sticky notes to cover his workspace from time to time when needing to write down quick ideas or reminders.
 
+Namjoon is a quick learner and enjoys tackling difficult tasks. He is currently learning Chinese through an online and mobile application and plans to revisit China with better communication skills. 
+If she were to use other systems or use new, digital reporting, she would prefer it to be demonstrated to her by someone. She feels unable to learn something new when it is just explained to her, and she dislikes reading user guides. She says it takes her a long time to study anything new and familiarise herself with it, and she tends to see more limitations than possibilities in new IT. Dorte often underestimates her IT proficiency and overestimates the time that it will take to learn something new, so she stalls before she even gets started.
+
+Reporting
+
+Dorte handles the tax cards for the business. She deals with and reports the wages, vacations, sickness benefits, and maternity leaves of the staff. She does the VAT returns and annual accounts of the company. In addition, she fills in the reports for Statistics Denmark and the Employer’s Reimbursement System AER.
+
+Dorte does not understand the logic of the IT system and does not trust everything to happen as it should. If she sends in a return form or report digitally, she likes a confirmation saying that the recipient has received the form.
+
+Her workday:
+
+She is not involved in the plumbing business as a trade, but she knows all the technical terms.
+She tidies things up. She does not want the others (her husband and the assistants) to make a mess in the basement where the office is as she is the one who has to look at it all day “Tidy up! Your mum does not work here!”
+She digs in and sometimes has to keep far too many balls in the air at the same time.
+She holds the fort, but does not get a lot of professional recognition in the company from the boss/her husband.
+She answers the telephone, handles mail, deliveries of goods (including invoices and delivery letters), and email.
+She handles the accounts, does some bookkeeping and writes invoices.
+She makes the coffee.
+She has occasional contact with the accountant.
+She does the invoicing of clients.
+She sends/delivers mail every day.
+She sends reminders.
+She handles customer contact (including damage control).
+She also walks the dog.
+Future goals
+
+Dorte dreams about a future where she no longer has to work and where she can spend more time travelling. She is still debating with Jan whether they should travel or buy a summer cottage where they can live all year round when they retire.
