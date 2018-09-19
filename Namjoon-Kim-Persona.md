@@ -21,7 +21,7 @@ Namjoon is a quick learner and enjoys tackling difficult tasks. He is currently 
 
 Namjoon meets one-on-one with his manager at least once a week if not every other week. Leads retrospectives at the end of every week with his sub-team in the company.
 
-### His workday:
+#### His workday:
 
 He brings donuts/pastries to the office on special occasions.
 He keeps his office space clean.
