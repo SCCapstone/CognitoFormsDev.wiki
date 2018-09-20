@@ -1,6 +1,8 @@
 Week Three (Sept. 16th - 22nd)
 -----------------------------------------------------
-* 
+* Meeting with client went well. Project objectives were clarified and the client described some of the tools they use (and expect us to use).
+
+* The team met on Wednesday, Sept. 19th. We discussed the upcoming milestones and assigned research objectives to each member of the team to better understand some of the tools the client had suggested to us to use.
 
 Week Two (Sept. 9th - 15th)
 -----------------------------------------------------
