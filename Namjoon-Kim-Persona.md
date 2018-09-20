@@ -17,7 +17,7 @@ Namjoon does software development and work on the 2 computer screens in his offi
 
 Namjoon is a quick learner and enjoys tackling difficult tasks. He is currently learning Chinese through an online and mobile application and plans to revisit China with better communication skills. In terms of coding languages, he is learning C# and has plans to integrate it somewhere within the company. He is more of a tactile learner, but finds that learning through audio and visuals is sometimes helpful in certain situations. Tends to take on more than he can handle at one time, and often ends up staying up late and losing sleep.
 
-The office received a few Alexas for the office because his manager is interested in using them to improve productivity. Namjoon has been researching about them and wants to use them for tasks around the office and potentially with future clients. 
+The office received a few Alexas for the office because his manager is interested in using them to improve employee productivity and enthusiasm. Namjoon has been assigned to lead the Alexa integration. As he sees it now, not only would they be helpful in managing their electrical components, but he would want to use the Alexas to allow employees throughout the company fill out forms to plan future events and get feedback on happenings within the company that are work and non-work related. Several times, employees have told him that they don't have a voice within the company because the hierarchy ladder is so hard to climb and they do not enjoy coming to work as often anymore. With the help of the Alexas, he hopes to improve the atmosphere in the office as well as employee satisfaction.
 
 ## Reporting
 
@@ -25,13 +25,14 @@ Namjoon meets one-on-one with his manager at least once a week if not every othe
 
 #### His workday:
 
-He brings donuts/pastries to the office on special occasions.
-He keeps his office space clean.
-He answers phone calls on his work phone.
-He responds to emails.
-He gets some professional recognition from his manager, but doesn't mind doing extra work in the background for the good of the company/project.
-He leaves early on Fridays to drink with friends.
+* He brings donuts/pastries to the office on special occasions.
+* He keeps his office space clean.
+* He answers phone calls on his work phone.
+* He responds to emails.
+* He gets some professional recognition from his manager, but doesn't 
+mind doing extra work in the background for the good of the company/project.
+* He leaves early on Fridays to drink with friends.
 
 ## Future goals
 
-Dreams of one day being a part of a life-changing technology that can influence other countries as well as South Korea.
+Namjoon wants to change the way the company interacts with its employees. He would like to get their feedback in an easy way that doesn't involve paper and improve productivity by increasing employee satisfaction within the company and therefore increase the quality of their product over time.
