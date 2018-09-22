@@ -1,3 +1,5 @@
+# September 21
+Met client and assigned research
 # **September 13th**
 Due to the hurricane the meeting with the client had to be changed to next week, and we are currently awaiting a response to solidify a time. Started to do some research into how to develope an Alexa skill.
  # **September 7th**
