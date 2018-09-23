@@ -11,5 +11,5 @@ Personas
 * [Katie Johnson](https://github.com/SCCapstone/CognitoFormsDev/wiki/Katie-Johnson-persona)
 
 Rough Drafts
-* [Rough Draft #1 - Jeffrey Cocklin](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%231)
-* [Rough Draft #2](https://github.com/SCCapstone/CognitoFormsDev/wiki/Mock-up-%232)
+* [Rough Draft #1 - Jeffrey C.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%231)
+* [Rough Draft #2 - Ayla E.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Mock-up-%232)
