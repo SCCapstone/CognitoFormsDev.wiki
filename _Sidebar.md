@@ -10,5 +10,6 @@ Personas
 * [Namjoon Kim](https://github.com/SCCapstone/CognitoFormsDev/wiki/Namjoon-Kim-Persona)
 * [Katie Johnson](https://github.com/SCCapstone/CognitoFormsDev/wiki/Katie-Johnson-persona)
 
-Mock-ups
+Rough Drafts
 * [Rough Draft #1 - Jeffrey Cocklin](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%231)
+* [Rough Draft #2](https://github.com/SCCapstone/CognitoFormsDev/wiki/Mock-up-%232)
