@@ -38,8 +38,13 @@ NO
 **_(5)	Form submitted. Confirmation email sent to *users email address”_**
 
 Above is an example of a form that could be done using the Alexa Skill for Cognito forms. Below are a few areas of note marked by a number above.
+
 1: Most to all Alexa users have this information tied to their Amazon account, which the Alexa has access to. These fields can easily be imported into the forms assuming the user would like these to be imported.
+
 2: This is a field that will occur commonly within Cognito Forms.
+
 3: Due to the occasional selectiveness of the Alexa’s voice recognition, any fields that are filled should be repeated.
+
 4: A final confirmation prompt should be included, as an extra layer of precision redundancy to ensure the form was properly filled out.
+
 5: Users that submit a form should get a receipt to ensure all parties are aware of the form’s contents.
