@@ -8,4 +8,4 @@ Original meeting time with our client was pushed back due to hurricane Florence.
 
 **week 3 sept17-sept23.**
 
-Met with client to discuss the goal of project. Research into technologies surrounding Cognito Forms such as Json, MS Flow, and Trello begins.  
+Met with client to discuss the goal of project. Research into technologies surrounding Cognito Forms such as Json, MS Flow, and Trello begins. Completed rough draft milestone.
