@@ -12,7 +12,7 @@ Personas
 
 Rough Drafts
 * [Rough Draft #1 - Jeffrey C.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%231)
-* [Rough Draft #2 - Ayla E.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Mock-up-%232)
+* [Rough Draft #2 - Ayla E.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%232)
 * [Rough Draft #3 - Nicholas B.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%233---Example-Conversation)
 * [Rough Draft #4 - Jaret K.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%234---Jaret-Kiser)
 * [Rough Draft #5 - Jake M.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Example-converstion)
