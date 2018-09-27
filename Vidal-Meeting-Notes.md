@@ -1,3 +1,19 @@
+### Sep 27, 2018
+
+[Actions on Google](https://developers.google.com/actions/extending-the-assistant)
+
+Look into showing stuff in screen. 
+
+Learn the cognitoapi. How do we submit an answer to a question from a form? `POST /form/22/q2 this is my answer`
+
+Can postpone detail design until you know what can and cannot be done.
+
+For next meeting:
+
+- Must do tutorial and build an assistant app. Figure out if what the client wants is even possible 🔥 
+- See [Webhooks](https://www.cognitoforms.com/support/66/data-integration/webhooks) alternative?
+- Tell me how we code an Alexa skill, or Google Conversation.
+
 ### Sep 19, 2018
 
 [Rough Design discussion](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/3)
