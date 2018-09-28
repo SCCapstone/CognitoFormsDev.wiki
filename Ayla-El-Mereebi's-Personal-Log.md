@@ -1,3 +1,11 @@
+# Milestone 5
+
+## Week 4: Sept 22nd - 28th
+* Finished research about Swagger Editor and Trello and presented findings to team
+* Submitted a rough draft of a design/flow chart of how our project would work
+* Started looking into how we can integrate GitLab with our GitHub for project management and ease of project overview
+* Added client to our Discord server
+
 # Milestones 1 - 4
 
 ## Week 3: Sept 15th - 21st
