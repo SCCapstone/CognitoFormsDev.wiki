@@ -6,7 +6,9 @@ Look into showing stuff in screen.
 
 Learn the cognitoapi. How do we submit an answer to a question from a form? `POST /form/22/q2 this is my answer`
 
-Can postpone detail design until you know what can and cannot be done.
+Watch my [Web Application Development lectures](https://cse.sc.edu/capstone/lecture/web-application-development).
+
+Can postpone detail design until you know what can and cannot be done. Let me know if you want to in our team conversation.
 
 For next meeting:
 
