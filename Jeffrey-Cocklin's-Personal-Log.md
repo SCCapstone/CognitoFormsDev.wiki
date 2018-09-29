@@ -1,4 +1,5 @@
 **week 4 sept24-sept30.**
+
 Team meeting held on discord to discussed feedback on milestone 5. Met with Dr. Vidal to discuss milestone 5 and 6, We were directed to research whether the client's desired digital assistant skill was feasible.  
 
 **week 3 sept17-sept23.**
