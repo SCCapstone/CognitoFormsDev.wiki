@@ -1,3 +1,5 @@
+# September 28
+Had meeting with Vidal and started to conduct research
 # September 21
 Met client and assigned research
 # **September 13th**
