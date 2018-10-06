@@ -1,4 +1,5 @@
 # Milestone 6
+## Week 5: Sept 29th - Oct 5th
 * Researched how to integrate GitLab with our GitHub, but concluded that after finding out about the complexity of the integration, decided that it would prove more trouble than it's worth. Thus, we will only be utilizing GitHub as of now for all our issue creations, wiki, etc.
 * Started research on making a Google Assistant demo for M6.
 
