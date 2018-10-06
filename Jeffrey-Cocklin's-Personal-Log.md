@@ -1,3 +1,7 @@
+**week 5 oct1-oct7.**
+
+Team meet to discuss what was feasible with an Alexa application, Significant limitations regarding form input fields were discovered.The client has been notified, and the team is currently awaiting additional information from the client, specifically whether they want to change the project direction, as well as what API information they can share with us. The design and requirements of the project will be determined by the clients response.
+
 **week 4 sept24-sept30.**
 
 Team meeting held on discord to discussed feedback on milestone 5. Met with Dr. Vidal to discuss milestone 5 and 6, We were directed to research whether the client's desired digital assistant skill was feasible.  
