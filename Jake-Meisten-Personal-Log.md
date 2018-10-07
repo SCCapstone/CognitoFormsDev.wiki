@@ -1,3 +1,5 @@
+# October 5th
+Conducted more research to see if project is feasible. Waiting for client response
 # September 28
 Had meeting with Vidal and started to conduct research
 # September 21
