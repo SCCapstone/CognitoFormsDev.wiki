@@ -1,3 +1,17 @@
+Week Six (Oct. 7th - 13th)
+-----------------------------------------------------
+* Client was contacted and they're aware of the limited capabilities of the design that may result from the lack of capabilities of the Google Assistant/Alexa. 
+
+* One of the constraints of the design was associated with fetching forms data and properties from Cognito Forms. The client had mentioned that we'll receive contact from one of their developers with information on how to resolve this issue.
+
+Week Five (Sept. 30th - Oct. 6th)
+-----------------------------------------------------
+* Team met via voice communication to clarify new project goals. Workarounds for previously discussed project constraints were proposed. Client will be contacted this week with detailed information regarding constraints and workarounds. After we receive client approval, we can move forward with the project design.
+
+Week Four (Sept. 23rd - 29th)
+-----------------------------------------------------
+* First in-person meeting with Vidal this week. Capabilities of Google Assistant/Alexa were addressed and severe modifications to the design of the project may be necessary. Team will be contacting client to clarify goals and confirm desire to move forward given newly discovered constraints. Extension for Milestone 6 will be requested.
+
 Week Three (Sept. 16th - 22nd)
 -----------------------------------------------------
 * Meeting with client went well. Project objectives were clarified and the client described some of the tools they use (and expect us to use).
