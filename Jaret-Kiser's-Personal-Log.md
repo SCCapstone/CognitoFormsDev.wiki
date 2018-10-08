@@ -8,3 +8,8 @@
 * Group had meeting with client and discussed several things, assigned different options for each member to research
 
 ## Week 4 (Sept 22-28)
+* Fully began research into possibilities for the project
+* Started playing with Alexa as well as research into different possible programs to use during development
+
+## Week 5 (Sept 29-Oct 5)
+* Finished research and team got together to communicate different possibilities with client for project feasibility as well as wants/needs
