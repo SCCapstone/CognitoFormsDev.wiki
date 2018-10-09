@@ -1,4 +1,4 @@
-                            # Detail design
+# Detailed Design
 ## Invocation
 cognito form
 
@@ -104,17 +104,19 @@ Intent- a function listen for a prompt to take some action
 See dataflow diagram, along with designs for Alexa home cards below. 
 *note home cards are used across Alexa devices, which limits their overall design, in favor of adhering to prescribed standards.
 
-![csce 490 cognito data flow](https://user-images.githubusercontent.com/23157098/46656080-337c4c00-cb7b-11e8-9828-52d2289940be.PNG)
+![csce 490 cognito data flow](https://user-images.githubusercontent.com/23157098/46657485-6116c480-cb7e-11e8-9e6b-d8d1e6f1aa0c.PNG)
 
 
 ### Screen Design 1- Questions are placed at the top of the screen next to the forms name, followed by the invocation command in grey. The client logo is presented in the middle. A reminder to the questions options is written below in black. 
 
-![csce 490 cognito screen 1](https://user-images.githubusercontent.com/23157098/46656106-442cc200-cb7b-11e8-9ec6-947b33ed1041.PNG)
+![csce 490 cognito screen 1](https://user-images.githubusercontent.com/23157098/46657503-70960d80-cb7e-11e8-8daf-47e0050d0531.PNG)
 
 
 ### Screen Design 2- All form names appear after the name of the app, followed by client logo, with grey invocation phrase to the right. Reminder of the question, as well as its options appear below the logo.
 
-![csce 490 cognito screen 2](https://user-images.githubusercontent.com/23157098/46656125-4f7fed80-cb7b-11e8-95fe-11071ff5f5bd.PNG)
+
+![csce 490 cognito screen 2](https://user-images.githubusercontent.com/23157098/46657521-7855b200-cb7e-11e8-9e69-37f421fb6975.PNG)
+
 
 Screen Design flow: Current questions are placed at the top of the screen, pushing older questions down as they appear.
 
