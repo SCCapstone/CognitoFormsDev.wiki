@@ -3,8 +3,8 @@
 cognito form
 
 ## Intents
-### getFormIntent -The intent launches an http request to our web server that retrieves Json data about the requested form indicated by{form_name}, parses it into a Question object to send back to alexa. 
-•	utterance 
+### getFormIntent -The intent launches an http request to our web server that retrieves Json data about the requested form indicated by{form_name}, parses it into a Question object to send back to Alexa. 
+•	Utterance 
 
            tell cognito form to start form{form_name}
 
@@ -26,11 +26,12 @@ cognito form
 
            cognito form fill {form_name}
 
+ •	Alexa response: “Opening cognito form {form_name}.”
 
 samples: these samples for this intent are to be determined at later date, when the client decides on a list of valid forms to include. The names of those forms will then be hard-coded into the sample array for this intent. “At the moment, the list of valid choices is not being included with the Choice field or the YesNo field. We are planning to add that in the near future.” - Royal Nguyen Product Development Manager Cognito forms
 
-### askQuestionIntent-If the array containing the Question objects returned from our server is not empty, pull out question and have alexa recite to user. As well as display question on amazon devices with a screens using home cards.
-•	   utterance 
+### askQuestionIntent-If the array containing the Question objects returned from our server is not empty, pull out question and have Alexa recite to user. As well as display question on amazon devices with a screens using home cards.
+•	  Utterance 
 
            cognito form get next Question
 
@@ -38,16 +39,18 @@ samples: these samples for this intent are to be determined at later date, when 
 
            tell cognito form continue
 
-          cognito form are there more questions
+           cognito form are there more questions
 
            ask cognito form any other questions
 
            ask cognito form is that all
-          cognito form more questions
 
+           cognito form more questions
+
+•	Alexa response: Alexa reads a question from an array containing the downloaded questions.
 
 ### answerIntent-listens for and stores answers to form questions during the session.
-•	utterance
+•	Utterance
 
        cognito form option one
 
@@ -69,6 +72,8 @@ samples: these samples for this intent are to be determined at later date, when 
 
        tell cognito form option five
 
+•	Alexa response: Store the answer as a string in an array.
+
 ### submitFormIntent- listens for users to say submit form, or delete form. If delete form is chosen the session ends. If the users says submit form the data is sent to our server to be parsed into Json and submitted to Cognito Forms.
 •	utterance
 
@@ -89,6 +94,7 @@ samples: these samples for this intent are to be determined at later date, when 
 
        cognito form delete
 
+****Alexa response: “[Submitting|Deleting] form {form_name}.”
 
 ### Definitions
 Question Objects- are Json key-value pairs {“Questions”:{“Question1”: <string>, “Options”: [Option 1<string>, Option 2 <string>,…]} }
