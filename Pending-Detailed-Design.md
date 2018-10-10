@@ -28,7 +28,7 @@ cognito form
 
  •	Alexa response: “Opening cognito form {form_name}.”
 
-samples: these samples for this intent are to be determined at later date, when the client decides on a list of valid forms to include. The names of those forms will then be hard-coded into the sample array for this intent. “At the moment, the list of valid choices is not being included with the Choice field or the YesNo field. We are planning to add that in the near future.” - Royal Nguyen Product Development Manager Cognito forms
+samples: these samples for this intent are to be determined at later date, when the client decides on a list of valid forms to include. The names of those forms will then be hard-coded into the sample array for this intent. 
 
 ### askQuestionIntent-If the array containing the Question objects returned from our server is not empty, pull out question and have Alexa recite to user. As well as display question on amazon devices with a screens using home cards.
 •	  Utterance 
@@ -127,9 +127,12 @@ See dataflow diagram, along with designs for Alexa home cards below.
 Screen Design flow: Current questions are placed at the top of the screen, pushing older questions down as they appear.
 
 ## Things we need
+
 •	Web server/ web hosting for our web app
+
 •	more information from client on API usage
+
 •	Structure of forms valid for use with our Alexa app.
 
-
-
+    At the moment, the list of valid choices is not being included with the Choice field or the YesNo field. 
+    We are planning to add that in the near future. - Royal Nguyen Product Development Manager Cognito Forms
