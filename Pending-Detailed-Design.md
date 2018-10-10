@@ -94,7 +94,7 @@ samples: these samples for this intent are to be determined at later date, when 
 
        cognito form delete
 
-****Alexa response: “[Submitting|Deleting] form {form_name}.”
+•	Alexa response: “[Submitting|Deleting] form {form_name}.”
 
 ### Definitions
 Question Objects- are Json key-value pairs {“Questions”:{“Question1”: <string>, “Options”: [Option 1<string>, Option 2 <string>,…]} }
