@@ -5,6 +5,9 @@ Logs
 * [Jeffrey Cocklin](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jeffrey-Cocklin's-Personal-Log)
 * [Nicholas Belegrinos](https://github.com/SCCapstone/CognitoFormsDev/wiki/Nicholas'-Belegrinos-Personal-Log)
 
+Milestone 6
+* [Detailed Design](https://github.com/SCCapstone/CognitoFormsDev/wiki/Pending-Detailed-Design)
+
 Personas
 * [Beverly, Smith](https://github.com/SCCapstone/CognitoFormsDev/wiki/Beverly,-Smith-Persona)
 * [Namjoon Kim](https://github.com/SCCapstone/CognitoFormsDev/wiki/Namjoon-Kim-Persona)
