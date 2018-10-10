@@ -6,7 +6,7 @@ Logs
 * [Nicholas Belegrinos](https://github.com/SCCapstone/CognitoFormsDev/wiki/Nicholas'-Belegrinos-Personal-Log)
 
 Milestone 6
-* [Detailed Design](https://github.com/SCCapstone/CognitoFormsDev/wiki/Pending-Detailed-Design)
+* [Detailed Design](https://github.com/SCCapstone/CognitoFormsDev/wiki/Detailed-Design)
 
 Personas
 * [Beverly, Smith](https://github.com/SCCapstone/CognitoFormsDev/wiki/Beverly,-Smith-Persona)
