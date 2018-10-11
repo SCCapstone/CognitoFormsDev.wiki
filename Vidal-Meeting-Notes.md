@@ -1,3 +1,7 @@
+### Oct 11, 2018
+
+USC closed so we [met online](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/5)
+
 ### Sep 27, 2018
 
 [Actions on Google](https://developers.google.com/actions/extending-the-assistant)
