@@ -1,3 +1,5 @@
+# October 12th
+Started to research more into ALEXA skills and start creating demo
 # October 5th
 Conducted more research to see if project is feasible. Waiting for client response
 # September 28
