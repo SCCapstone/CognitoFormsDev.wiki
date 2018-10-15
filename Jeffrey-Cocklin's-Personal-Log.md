@@ -1,6 +1,6 @@
 **week 6 oct8-14**
 
-Team received the API from Cognito Forms.
+Team received the API from Cognito Forms. Completed Detailed draft and submitted, along with Requirements milestone. Completed sample project and placed in sample repo: [sample project](https://github.com/SCCapstone/m3-tjcocklin)
 
 **week 5 oct1-oct7.**
 
