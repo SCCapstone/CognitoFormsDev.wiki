@@ -1,3 +1,5 @@
+# M3 demo
+https://github.com/SCCapstone/m3-jmeisten
 # October 12th
 Started to research more into ALEXA skills and start creating demo
 # October 5th
