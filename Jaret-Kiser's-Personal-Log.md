@@ -14,5 +14,8 @@
 ## Week 5 (Sept 29-Oct 5)
 * Finished research and team got together to communicate different possibilities with client for project feasibility as well as wants/needs
 
-## Week 5 (Oct 6-12)
+## Week 6 (Oct 6-12)
 * Super busy week with other classes punctuated by internet outages, could not do much more work than sign off on things
+
+## Week 7 (Oct 13-19)
+* Created and demoed Alexa skill for Research Milestone found here https://github.com/SCCapstone/m3-jaretmkiser
