@@ -1,3 +1,7 @@
+Week Seven (Oct. 14th - 20th)
+-----------------------------------------------------
+* [Link to Milestone 3 Repo.](https://github.com/SCCapstone/m3-belegrin)
+
 Week Six (Oct. 7th - 13th)
 -----------------------------------------------------
 * Client was contacted and they're aware of the limited capabilities of the design that may result from the lack of capabilities of the Google Assistant/Alexa. 
