@@ -1,6 +1,7 @@
 # Milestone 7
 ## Week 6: Oct 6th - Oct 13th
 * Continued work on demo 
+* My personal repo: [m3-aylapaz](https://github.com/SCCapstone/m3-aylapaz)
 
 # Milestone 6
 ## Week 5: Sept 29th - Oct 5th
