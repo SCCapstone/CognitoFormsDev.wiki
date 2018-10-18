@@ -1,3 +1,7 @@
+### Oct 18, 2018
+
+Requirements not approved. We will wait till next semester. There is enough there for this semester. See [#24](../issues/24) 
+
 ### Oct 11, 2018
 
 USC closed so we [met online](https://github.com/orgs/SCCapstone/teams/cognitoformsdev/discussions/5).
