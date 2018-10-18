@@ -104,6 +104,20 @@ Inputs:
 
    ask cognito form to submit form
 
+    
+### Requirements Description: Once submitInent is invoked from the input above, the app will take the stored answers from the form session, and send them to cognitoforms.com, or delete the form information.
+
+ 
+• If the input given is not one of the accepted responses alexa will respond with a default error message, these error messages are built in to Alexa.
+### Outputs: If the user replies with one of the submit commands the form will be submitted to cognitoforms.com. Alexa will then respond “submitting form” followed by form name.
+
+
+## Functional Requirement 5
+### Requirement Name: submitIntent. 
+### Requirement #: FR-5 
+### Introduction: This requirement must decide on what to do with form upon completion. 
+### Inputs: 
+
    cognito form delete form
 
    tell cognito form to delete form
@@ -112,10 +126,7 @@ Inputs:
 
    cognito form delete
  
-### Requirements Description: Once submitInent is invoked from the input above, the app will take the stored answers from the form session, and send them to cognitoforms.com, or delete the form information.
+### Requirements Description: Once deleteInent is invoked from the input above, the app will take the stored answers from the form session, and delete the form information.
 
-• If the user fails to give a valid response within 16 seconds of invoking the Intent the Alexa session will end, and no data collected will persist. 
 • If the input given is not one of the accepted responses alexa will respond with a default error message, these error messages are built in to Alexa.
-### Outputs: If the user input matches one of the delete inputs, Alexa will respond with “Deleting form data” followed by the name of the form. If the user replies with one of the submit commands the form will be submitted to cognitoforms.com. Alexa will then respond “submitting form” followed by form name.
-
-
+### Outputs: If the user input matches one of the delete inputs, Alexa will respond with “Deleting form data” followed by the name of the form.
