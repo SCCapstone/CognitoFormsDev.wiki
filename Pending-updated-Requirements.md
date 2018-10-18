@@ -26,6 +26,7 @@ Inputs:
 ### Requirements Description: Once the cognito form skill has been invoked, the user must invoke the getNewFormIntent using one of the above inputs to retrieve the desired form. Once invoked the getNewForm will make a request to cognitoforms.com and retrieve a Json version of the form.
  
 • If the user fails to give a valid form within 16 seconds of invoking the intent Alexa session will end, and no data collected will persist. 
+
 • If the form name is invalid file alexa will respond with a default error message, these error messages are built in to Alexa.
 ### Outputs: Alexa will respond with “Readying form,” followed by the form name.
 
@@ -53,6 +54,7 @@ Inputs:
 ### Requirements Description: Once getNewFormIntent has been invoked, the user must then invoke the askQuestionIntent using one of the above inputs. 
  
 • If the user fails to give a valid response within 16 seconds of invoking the Intent the Alexa session will end, and no data collected will persist. 
+
 • If the response given is not one of the accepted responses alexa will respond with a default error message, these error messages are built in to Alexa.
 ### Outputs: Alexa will respond with “I have a question for you” followed by one of the questions from the json form, followed by the accepted responses.
 
@@ -86,6 +88,7 @@ Inputs:
 ### Requirements Description: Once askQuestionIntent has been invoked and the question and options read, the user must then invoke the answerIntent using one of the above inputs. Alexa will then check to see if the answer is valid. 
 
 • If the user fails to give a valid response within 16 seconds of invoking the Intent the Alexa session will end, and no data collected will persist. 
+
 • If the input given is not one of the accepted responses alexa will respond with a default error message, these error messages are built in to Alexa.
 ### Outputs: If the input is valid and within the accepted range of options for the question, alexa will respond “Storing answer,” followed by the chosen option. If the input is valid but not within the accepted range of s options, e.g. A true of false question with option 1 true, option 2 false, user answers option 3, Alexa responds “I’m sorry, that answer is invalid, say reprompt to repeat the question”.
 
