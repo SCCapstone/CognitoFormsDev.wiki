@@ -1,3 +1,5 @@
+# October 19th
+Demoed demo discussed Mileston 8
 # M3 demo
 https://github.com/SCCapstone/m3-jmeisten
 # October 12th
