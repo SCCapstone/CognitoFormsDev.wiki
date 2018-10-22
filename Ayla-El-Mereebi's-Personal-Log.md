@@ -1,6 +1,6 @@
 # Milestone 3
 ## Week 7: Oct 13th - 19th
-* Created and demoed an Alexa skill for Milestone 3
+* Finished and demoed an Alexa skill for Milestone 3
 
 # Milestone 7
 ## Week 6: Oct 6th - Oct 12th
