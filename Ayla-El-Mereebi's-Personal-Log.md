@@ -1,5 +1,9 @@
+# Milestone 3
+## Week 7: Oct 13th - 19th
+* Created and demoed an Alexa skill for Milestone 3
+
 # Milestone 7
-## Week 6: Oct 6th - Oct 13th
+## Week 6: Oct 6th - Oct 12th
 * Continued work on demo 
 * My personal repo: [m3-aylapaz](https://github.com/SCCapstone/m3-aylapaz)
 
@@ -9,7 +13,6 @@
 * Started research on making a Google Assistant demo for M6.
 
 # Milestone 5
-
 ## Week 4: Sept 22nd - 28th
 * Finished research about Swagger Editor and Trello and presented findings to team
 * Submitted a rough draft of a design/flow chart of how our project would work
