@@ -15,7 +15,7 @@ form_name- the name of the requested form.
 
 ## Model/Schema
 
-![csce 490 model](https://user-images.githubusercontent.com/23157098/47274074-a0c1b100-d56d-11e8-99b7-f5a7ae818d68.PNG)
+![csc 490 model](https://user-images.githubusercontent.com/23157098/47319917-efc71f00-d61d-11e8-8d8b-d667b680cdd6.PNG)
 
 ### Controller
 Jmestien
@@ -26,7 +26,9 @@ JaretKiser
 ## View
 
 ### Alexa only
+
 User invocation.
+
 Alexa Response.
 
 ### Amazon echo show only
