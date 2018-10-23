@@ -1,10 +1,10 @@
 **week 8 oct22-28**
 
-Team is currently in the process of putting finishing touches of Milestone 8.
+After finally regaining access to the repository team put finishing touches of milestone 8, architecture wiki page and submit.
 
 **week 7 oct15-21**
 
-Team demonstrated their own individual sample projects. Worked on Milestone 8 architecture wiki. Submission of milestone 8 delayed by Github outage. Github outage continued into Monday morning.
+Team demonstrated their own individual sample projects. Worked on Milestone 8 architecture wiki. Submission of milestone 8 delayed by Github outage. I've notified Dr. Vidal of the situation and asked for an extension due to the circumstances. Github outage continued into early Monday morning.
 
 **week 6 oct8-14**
 
