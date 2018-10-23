@@ -1,3 +1,11 @@
+**week 8 oct22-28**
+
+Team is currently in the process of putting finishing touches of Milestone 8.
+
+**week 7 oct15-21**
+
+Team demonstrated their own individual sample projects. Worked on Milestone 8 architecture wiki. Submission of milestone 8 delayed by Github outage. Github outage continued into Monday morning.
+
 **week 6 oct8-14**
 
 Team received the API from Cognito Forms. Completed Detailed draft and submitted, along with Requirements milestone. Completed sample project and placed in sample repo: [sample project](https://github.com/SCCapstone/m3-tjcocklin)
