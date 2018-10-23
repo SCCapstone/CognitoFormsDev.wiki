@@ -9,7 +9,7 @@ Milestone 6
 * [Detailed Design](https://github.com/SCCapstone/CognitoFormsDev/wiki/Detailed-Design)
 
 Architecture
-*[Architecture](https://github.com/SCCapstone/CognitoFormsDev/wiki/Architecture)
+* [Architecture](https://github.com/SCCapstone/CognitoFormsDev/wiki/Architecture)
 
 Personas
 * [Beverly, Smith](https://github.com/SCCapstone/CognitoFormsDev/wiki/Beverly,-Smith-Persona)
