@@ -8,6 +8,9 @@ https://services.cognitoforms.com/forms/api/apikey/forms
 https://services.cognitoforms.com/forms/api/apikey/forms/form_name/schema
 https://services.cognitoforms.com/forms/api/apikey/forms/form_name/entry
 
+# UML DIAGRAM
+https://drive.google.com/file/d/1qCoACDbtzvs1RboIy-cLhFjV7HIJnsmv/view?usp=sharing
+
 ### Parameters:
 Apikey- a 36 character key used to access an organizations forms, designated by the client (cognito forms).
 
