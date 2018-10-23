@@ -1,5 +1,11 @@
+Week Eight (Oct. 21st - 27th)
+-----------------------------------------------------
+* 
+
 Week Seven (Oct. 14th - 20th)
 -----------------------------------------------------
+* Worked on creating an Alexa skill to demo for Milestone 3.
+
 * [Link to Milestone 3 Repo.](https://github.com/SCCapstone/m3-belegrin)
 
 Week Six (Oct. 7th - 13th)
