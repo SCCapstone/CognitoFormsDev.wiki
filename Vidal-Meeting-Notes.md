@@ -1,3 +1,27 @@
+### Oct 25, 2018
+Did not attend:
+- Nicholas Belegrinos [@belegrin](https://github.com/belegrin)
+
+For POC, User can say
+- U: "list all forms" A: "form 1 Scheduling form, form 2 survey form..." 
+- U: "get form 2" A: "form retrieved"
+- A: "<reads first question in form 2>" U: "<answers>" Repeat
+
+TODO: Update POC Issues to be from User's perspective, as above, and more detailed (ie, specific). @-mention me when done.
+
+Will try to demo on a real Alexa. Looking into approval process. Look into publishing.
+
+Checkout [Serverless - The Serverless Application Framework powered by AWS Lambda, API Gateway, and more](https://serverless.com/)
+
+Discussed [#24](../issues/24) 
+
+Detailed design has not been graded. Team will add an issue for me/tas to grade.
+
+For next meeting:
+- Add POC issues
+- start coding
+- demo
+
 ### Oct 18, 2018
 
 Requirements not approved. We will wait till next semester. There is enough there for this semester. See [#24](../issues/24) 
