@@ -5,7 +5,7 @@ Did not attend:
 For POC, User can say
 - U: "list all forms" A: "form 1 Scheduling form, form 2 survey form..." 
 - U: "get form 2" A: "form retrieved"
-- A: "<reads first question in form 2>" U: "<answers>" Repeat
+- A: "<reads first question in form 2>", U: "<answers>" Repeat
 
 TODO: Update POC Issues to be from User's perspective, as above, and more detailed (ie, specific). @-mention me when done.
 
