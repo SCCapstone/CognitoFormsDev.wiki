@@ -22,3 +22,6 @@ Rough Drafts
 * [Rough Draft #3 - Nicholas B.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%233---Example-Conversation)
 * [Rough Draft #4 - Jaret K.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Rough-Draft-%234---Jaret-Kiser)
 * [Rough Draft #5 - Jake M.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Example-converstion)
+
+Vidal Meeting Notes
+* [Vidal Mtg Nts](https://github.com/SCCapstone/CognitoFormsDev/wiki/Vidal-Meeting-Notes)
