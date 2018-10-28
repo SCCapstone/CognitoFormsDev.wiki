@@ -22,3 +22,6 @@ https://github.com/SCCapstone/m3-jaretmkiser
 
 ## Week 7 (Oct 13-19)
 * Created and demoed Alexa skill for Research Milestone found here https://github.com/SCCapstone/m3-jaretmkiser
+
+## Week 8 (Oct 20-26)
+* Discussed next steps for M9 and proof on concept with rest of team
