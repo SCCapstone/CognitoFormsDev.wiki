@@ -1,3 +1,15 @@
+### Oct 28, 2018
+
+POC Issues approved:
+
+[#23 User can say, "tell cognito form get form {form name}"](../issues/23)  
+[#22 User can say "tell cognito form submit form"](../issues/22)  
+[#21 User can say, "tell cognito form next question"](../issues/21)  
+[#20 User can say, "tell cognito form option {option number}"](../issues/20)  
+[#19 User can say "tell cognito form voice answers"](../issues/19)  
+
+The replies to the above commands are shown in the Issue details. All commands must have appropiate response.
+
 ### Oct 25, 2018
 Did not attend:
 - Nicholas Belegrinos [@belegrin](https://github.com/belegrin)
