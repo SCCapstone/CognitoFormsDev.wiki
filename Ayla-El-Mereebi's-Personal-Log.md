@@ -1,3 +1,7 @@
+# Milestone 9
+## Week 8: Oct 20th - 26th
+* Started work on figuring out how to complete Source Control milestone
+
 # Milestone 3
 ## Week 7: Oct 13th - 19th
 * Finished and demoed an Alexa skill for Milestone 3
