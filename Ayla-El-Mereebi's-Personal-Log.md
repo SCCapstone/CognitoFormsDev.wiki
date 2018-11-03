@@ -1,4 +1,7 @@
 # Milestone 9
+## Week 9: Oct 27th - Nov 3rd
+* Finished Source Control milestone
+
 ## Week 8: Oct 20th - 26th
 * Started work on figuring out how to complete Source Control milestone
 
