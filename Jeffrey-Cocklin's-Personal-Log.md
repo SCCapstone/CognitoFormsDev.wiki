@@ -4,7 +4,7 @@ Updated the Proof of Concept issues to reflect the users perspective. Met with c
 
 **week 8 oct22-28**
 
-After finally regaining access to the repository, team put finishing touches of milestone 8 architecture wiki page and submit.
+After finally regaining access to the repository, team put finishing touches of milestone 8 architecture wiki page and submitted assignment for grading.
 
 **week 7 oct15-21**
 
