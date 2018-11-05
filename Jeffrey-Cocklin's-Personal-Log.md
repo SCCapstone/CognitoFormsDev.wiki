@@ -1,3 +1,7 @@
+**week 9 oct29-Nov4**
+
+Updated the Proof of Concept issues to reflect the users perspective. Met with client to demonstrate progress, and discuss possibilities.  
+
 **week 8 oct22-28**
 
 After finally regaining access to the repository, team put finishing touches of milestone 8 architecture wiki page and submit.
