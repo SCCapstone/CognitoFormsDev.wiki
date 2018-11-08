@@ -1,3 +1,7 @@
+**week 10 Nov5 -Nov11**
+
+Added MIT LICENSE page merge request, Added ReadME to the project, worked on POC getForm will commit to a branch  later. Experimented with postman app, recommended by client, for making http GET and POST requests to cognitoforms.com.
+
 **week 9 oct29-Nov4**
 
 Updated the Proof of Concept issues to reflect the users perspective. Met with client to demonstrate progress, and discuss possibilities.  
