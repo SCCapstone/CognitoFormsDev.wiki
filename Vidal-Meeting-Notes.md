@@ -1,3 +1,18 @@
+### Nov 8, 2018
+
+- Jaret Kiser [@jaretmkiser](https://github.com/jaretmkiser)
+
+Added [#38](../issues/38).
+
+Don't assign everyone to every issue. If you do, no one will do it.
+
+Every meeting from now on is a demo.
+
+Demo: can ask alexa to start a form, alexa then asks questions from a static json file, which simulates the response we will get from cognito.
+
+Will demo on a device.
+
+
 ### Oct 28, 2018
 
 POC Issues approved:
