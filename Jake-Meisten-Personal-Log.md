@@ -1,3 +1,5 @@
+# Nov 9
+Met with vidal
 # Nov 2
 Met with client to talk about next steps in implementing proof of concept
 # October 19th
