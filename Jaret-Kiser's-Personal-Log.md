@@ -25,3 +25,12 @@ https://github.com/SCCapstone/m3-jaretmkiser
 
 ## Week 8 (Oct 20-26)
 * Discussed next steps for M9 and proof on concept with rest of team
+
+## Week 9 (Oct 27-Nov 2)
+* Met with client to discuss direction of project
+
+## Week 10 (Nov 3-9)
+* Sick, massive internet outages, and copious amounts of work for other classes
+
+## Week 11 (Nov 10-16)
+* Local work done on POC issues
