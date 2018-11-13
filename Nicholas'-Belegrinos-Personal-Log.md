@@ -1,3 +1,15 @@
+Week Eleven (Nov. 11th - 17th)
+-----------------------------------------------------
+*
+
+Week Ten (Nov. 4th - 10th)
+-----------------------------------------------------
+* Meeting with client on Friday. I was unable to attend, but I was caught up on the meeting discussions by the other team members.
+
+Week Nine (Oct. 28th - Nov. 3rd)
+-----------------------------------------------------
+*
+
 Week Eight (Oct. 21st - 27th)
 -----------------------------------------------------
 * 
