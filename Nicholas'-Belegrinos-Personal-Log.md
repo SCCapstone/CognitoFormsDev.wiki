@@ -10,11 +10,13 @@ Week Ten (Nov. 4th - 10th)
 
 Week Nine (Oct. 28th - Nov. 3rd)
 -----------------------------------------------------
-*
+* New branches created and modified to satisfy the requirements for Milestone 9. Will need to clean up repo and remove dummy branches later on after grading is completed.
 
 Week Eight (Oct. 21st - 27th)
 -----------------------------------------------------
 * Discussed with team members what needs to be done moving forward.
+
+* Refreshed knowledge of Github source control procedure and work flow. Began working on Milestone 9: Source Control.
 
 Week Seven (Oct. 14th - 20th)
 -----------------------------------------------------
