@@ -1,9 +1,11 @@
 Week Eleven (Nov. 11th - 17th)
 -----------------------------------------------------
-*
+* Working on assigned Proof of Concept issue.
 
 Week Ten (Nov. 4th - 10th)
 -----------------------------------------------------
+* Meeting with Vidal on Thurs. to discuss project and requirements moving forward.
+
 * Meeting with client on Friday. I was unable to attend, but I was caught up on the meeting discussions by the other team members.
 
 Week Nine (Oct. 28th - Nov. 3rd)
@@ -12,7 +14,7 @@ Week Nine (Oct. 28th - Nov. 3rd)
 
 Week Eight (Oct. 21st - 27th)
 -----------------------------------------------------
-* 
+* Discussed with team members what needs to be done moving forward.
 
 Week Seven (Oct. 14th - 20th)
 -----------------------------------------------------
