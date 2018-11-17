@@ -1,6 +1,6 @@
 **week 10 Nov5 -Nov11**
 
-Added MIT LICENSE page merge request, Added ReadME to the project, worked on issue #40 will commit to a branch  later. Experimented with postman app, recommended by client, for making http GET and POST requests to cognitoforms.com. Completed issue #40. Discovered slot type amazon.searchQuery, this slot may potentially enhance our ability to capture free-form user data; this presents an intriguing development. 
+Added MIT LICENSE page merge request, Added ReadME to the project, worked on issue #40 will commit to a branch  later. Experimented with postman app, recommended by client, for making http GET and POST requests to cognitoforms.com. Completed issue #40.  
 
 **week 9 oct29-Nov4**
 
