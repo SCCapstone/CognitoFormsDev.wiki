@@ -5,7 +5,7 @@
 ## Week 10: Nov 3th - 9th
 * Did nothing
 
-## ------------------------
+## -------------------------------------------------------------------------------
 # Milestone 9
 ## Week 9: Oct 27th - Nov 2rd
 * Finished Source Control milestone
