@@ -13,20 +13,24 @@
 ## Week 8: Oct 20th - 26th
 * Started work on figuring out how to complete Source Control milestone
 
+## -------------------------------------------------------------------------
 # Milestone 3
 ## Week 7: Oct 13th - 19th
 * Finished and demoed an Alexa skill for Milestone 3
 
+## -------------------------------------------------------------------------
 # Milestone 7
 ## Week 6: Oct 6th - Oct 12th
 * Continued work on demo 
 * My personal repo: [m3-aylapaz](https://github.com/SCCapstone/m3-aylapaz)
 
+## -------------------------------------------------------------------------
 # Milestone 6
 ## Week 5: Sept 29th - Oct 5th
 * Researched how to integrate GitLab with our GitHub, but concluded that after finding out about the complexity of the integration, decided that it would prove more trouble than it's worth. Thus, we will only be utilizing GitHub as of now for all our issue creations, wiki, etc.
 * Started research on making a Google Assistant demo for M6.
 
+## -------------------------------------------------------------------------
 # Milestone 5
 ## Week 4: Sept 22nd - 28th
 * Finished research about Swagger Editor and Trello and presented findings to team
@@ -34,6 +38,7 @@
 * Started looking into how we can integrate GitLab with our GitHub for project management and ease of project overview
 * Added client to our Discord server
 
+## -------------------------------------------------------------------------
 # Milestones 1 - 4
 
 ## Week 3: Sept 15th - 21st
