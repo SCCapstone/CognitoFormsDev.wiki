@@ -5,7 +5,7 @@ The chosen development framework is Alexa Skills Kit SDK with AWS Lambda. The Al
 
 ## URLs
 https://services.cognitoforms.com/forms/api/apikey/forms  
-https://services.cognitoforms.com/forms/api/apikey/forms/form_name/schema
+https://services.cognitoforms.com/forms/api/apikey/forms/form_name/schema  
 https://services.cognitoforms.com/forms/api/apikey/forms/form_name/entry
 
 ## UML DIAGRAM
