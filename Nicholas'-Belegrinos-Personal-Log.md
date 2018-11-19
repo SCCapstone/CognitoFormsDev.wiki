@@ -1,3 +1,7 @@
+Week Twelve (Nov. 18th - 24th)
+-----------------------------------------------------
+* More work on assigned PoC issue. 
+
 Week Eleven (Nov. 11th - 17th)
 -----------------------------------------------------
 * Working on assigned Proof of Concept issue.
