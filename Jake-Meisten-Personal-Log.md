@@ -1,3 +1,5 @@
+# Nov 16
+Finished my POC 
 # Nov 9
 Met with vidal
 # Nov 2
