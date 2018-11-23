@@ -1,4 +1,7 @@
 # Milestone 10
+## Week 12: Nov 17th - Nov 23rd
+* Worked on my POC and pushed my changes, but was unable to test it. Planning to get together with somebody on Sunday to figure out why I can't test it and to get it working.
+
 ## Week 11: Nov 10th - Nov 16th
 * Did nothing
 
