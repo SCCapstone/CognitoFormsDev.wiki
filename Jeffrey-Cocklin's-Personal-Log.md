@@ -1,10 +1,10 @@
 **week 12 Nov19-25**
 
-Testing and Debugging Proof of Concept methods: issues #19, #20. Adding additionally components to issue #19 for eventual form submission. Created issue for YesIntent, and NoIntent bug.
+Testing and Debugging Proof of Concept methods: issues #19, #20. Adding additionally components to issues #19 and #20 for eventual form submission. Created issue for YesIntent, and NoIntent bug.
 
 **week 11 Nov12-18**
 
-Completed Proof of Concept issues #23, merged with master branch. Set internal team deadlines to ensure milestone progress.
+Completed Proof of Concept issues #23, merged with master branch. Set internal team deadlines to insure milestone progress.
 
 **week 10 Nov5 -Nov11**
 
