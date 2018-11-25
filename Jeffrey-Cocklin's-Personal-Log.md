@@ -1,3 +1,11 @@
+**week 12 Nov19-25**
+
+Testing and Debugging Proof of Concept methods: issues #19, #20. Adding additionally components to issue #19 for eventual form submission. Created issue for YesIntent, and NoIntent bug.
+
+**week 11 Nov12-18**
+
+Completed Proof of Concept issues #23, merged with master branch. Set internal team deadlines to ensure milestone progress.
+
 **week 10 Nov5 -Nov11**
 
 Added MIT LICENSE page merge request, Added ReadME to the project, worked on issue #40 will commit to a branch  later. Experimented with postman app, recommended by client, for making http GET and POST requests to cognitoforms.com. Completed issue #40.  
