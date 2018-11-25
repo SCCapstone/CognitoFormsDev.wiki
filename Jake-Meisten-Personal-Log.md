@@ -1,3 +1,5 @@
+# Nov 23
+Fixed issue with Yes and No intents
 # Nov 16
 Finished my POC 
 # Nov 9
