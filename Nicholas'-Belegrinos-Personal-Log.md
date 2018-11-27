@@ -1,6 +1,10 @@
+Week Thirteen (Nov. 25th - Dec. 1st)
+-----------------------------------------------------
+* PoC assignment was completed and merged into the master branch on Monday, Nov. 26th. Was unable to test until the "nextQuestionIntent" PoC issue was completed.
+
 Week Twelve (Nov. 18th - 24th)
 -----------------------------------------------------
-* More work on assigned PoC issue. 
+* More work on assigned PoC issue. Thanksgiving break, an Exam, and a lot of work outside of classes this week meant not a lot of progress was made.
 
 Week Eleven (Nov. 11th - 17th)
 -----------------------------------------------------
