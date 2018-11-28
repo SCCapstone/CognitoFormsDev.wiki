@@ -3,7 +3,7 @@
 ## ---Roles---
 * Captain: Ayla El-Mereebi
 * Editor: Jaret Kiser
-* Client Representative/Lead Programmer: Jeffrey Cocklin
+* Client Representative & Development lead: Jeffrey Cocklin
 * Tester: Jake Meisten
 * Researcher: Nicholas Belegrino
 * Repo master: Ayla El-Mereebi
