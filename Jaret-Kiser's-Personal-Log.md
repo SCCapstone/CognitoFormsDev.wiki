@@ -34,3 +34,9 @@ https://github.com/SCCapstone/m3-jaretmkiser
 
 ## Week 11 (Nov 10-16)
 * Local work done on POC issues
+
+## Week 12 (Nov 17-23)
+* Finished POC Issues
+
+## Week 13 (Nov 24-30)
+* Reviewed information for presentation
