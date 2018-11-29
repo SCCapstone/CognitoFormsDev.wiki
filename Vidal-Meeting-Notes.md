@@ -1,3 +1,16 @@
+### Nov 29, 2018
+Did not attend:
+- Jacob Meisten [@jmeisten](https://github.com/jmeisten)
+- Jeffrey Cocklin [@tjcocklin](https://github.com/tjcocklin)
+
+Demo:
+- can get form from cognito, read questions, give answers
+- post results back to cognito, sort of (buggy)
+
+Team will place the code in one of our Alexas. rmaustin@cse.sc.edu Ryan Austin: ask him about getting the Alexa dot. Will create a test account and associate the Alexa with it.
+
+Put the test account credentials on the Relase. 
+
 ### Nov 8, 2018
 
 - Jaret Kiser [@jaretmkiser](https://github.com/jaretmkiser)
