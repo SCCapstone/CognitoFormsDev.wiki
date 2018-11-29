@@ -1,3 +1,7 @@
+**week 13 Nov26-Dec2**
+
+Debugging and enhancing Proof of Concept code continues, new issues have been generated for fall presentation. Presentation date slated for Dec 7. 1-4 p.m.
+
 **week 12 Nov19-25**
 
 Testing and Debugging Proof of Concept issues: #19, #20. Adding additionally components to issues #19 and #20 for eventual form submission. Created issue for YesIntent, and NoIntent bug. Current progress toward milestone completion at 80%, awaiting completion of issues #21 and #22.
