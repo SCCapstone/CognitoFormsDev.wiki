@@ -1,6 +1,6 @@
 **week 13 Nov26-Dec2**
 
-Merged in nextQuestionIntent branch to master branch, debugging and enhancing Proof of Concept code continues. New issues have been generated for milestone 11. Presentation date slated for Dec 7. 1-4 p.m.
+Merged in nextQuestionIntent branch to master branch, debugging and enhancing Proof of Concept code continues. New issues have been generated for milestone 11. Presentation date slated for Dec 7. 1-4 p.m. Current progress 99%, additional testing necessary.
 
 **week 12 Nov19-25**
 
