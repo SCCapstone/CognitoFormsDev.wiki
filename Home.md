@@ -6,4 +6,4 @@
 * Client Representative & Development lead: Jeffrey Cocklin
 * Tester: Jake Meisten
 * Researcher: Nicholas Belegrino
-* Repo master: Ayla El-Mereebi
+* Repo master: Jeffrey Cocklin
