@@ -9,37 +9,37 @@
 ### Week 11: Nov 10th - Nov 16th
 * Did nothing
 
-## Week 10: Nov 3th - 9th
+### Week 10: Nov 3th - 9th
 * Did nothing
 
 ## -------------------------------------------------------------------------
 # Milestone 9
-## Week 9: Oct 27th - Nov 2rd
+### Week 9: Oct 27th - Nov 2rd
 * Finished Source Control milestone
 
-## Week 8: Oct 20th - 26th
+### Week 8: Oct 20th - 26th
 * Started work on figuring out how to complete Source Control milestone
 
 ## -------------------------------------------------------------------------
 # Milestone 3
-## Week 7: Oct 13th - 19th
+### Week 7: Oct 13th - 19th
 * Finished and demoed an Alexa skill for Milestone 3
 
 ## -------------------------------------------------------------------------
 # Milestone 7
-## Week 6: Oct 6th - Oct 12th
+### Week 6: Oct 6th - Oct 12th
 * Continued work on demo 
 * My personal repo: [m3-aylapaz](https://github.com/SCCapstone/m3-aylapaz)
 
 ## -------------------------------------------------------------------------
 # Milestone 6
-## Week 5: Sept 29th - Oct 5th
+### Week 5: Sept 29th - Oct 5th
 * Researched how to integrate GitLab with our GitHub, but concluded that after finding out about the complexity of the integration, decided that it would prove more trouble than it's worth. Thus, we will only be utilizing GitHub as of now for all our issue creations, wiki, etc.
 * Started research on making a Google Assistant demo for M6.
 
 ## -------------------------------------------------------------------------
 # Milestone 5
-## Week 4: Sept 22nd - 28th
+### Week 4: Sept 22nd - 28th
 * Finished research about Swagger Editor and Trello and presented findings to team
 * Submitted a rough draft of a design/flow chart of how our project would work
 * Started looking into how we can integrate GitLab with our GitHub for project management and ease of project overview
@@ -48,11 +48,13 @@
 ## -------------------------------------------------------------------------
 # Milestones 1 - 4
 
-## Week 3: Sept 15th - 21st
+### Week 3: Sept 15th - 21st
 * Finished Namjoon Kim persona and closed Milestone 4 after the other 2 personas were finished
 * Started research into Trello and Swagger Editor
 * Created a Discord server for team and will be adding our client to the server to have constant communication in addition to email.
-## Week 2: Sept 8th - 14th
+
+### Week 2: Sept 8th - 14th
 Closed issue for Milestone 1. Started one of the 3 personas (Namjoon Kim) in the Wiki. Read requirements for Milestones 2, 3, and 4.
-## Week 1: Sept 1st - 7th
+
+### Week 1: Sept 1st - 7th
 Met up with my team members for the first time on Wednesday, Sept 5th @ 1pm in the Capstone lab. We got to know each other a little bit before delving into the details about the project and Milestone 1. I was elected team captain and will be representing my team from now on. Read through what Milestone 1 is and will be adding it to our repo.
