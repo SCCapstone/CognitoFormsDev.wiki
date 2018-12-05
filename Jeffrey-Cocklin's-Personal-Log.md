@@ -1,6 +1,6 @@
 **week 14 Dec3-9**
 
-Found and fixed bug effecting questions with fieldsubtype "Checkboxes", cleaned up comments, Pruned unnecessary branches in repo. Acquired Amazon echo spot for the demo. Testing and setting up echo spot for Poc demonstration on Dec 7. Debugging and testing continues.
+Found and fixed bug effecting questions with fieldsubtype "Checkboxes", cleaned up comments, Pruned unnecessary branches in repo. Acquired Amazon echo spot for the demo. Testing and setting up echo spot with my Amazon dev account, for Poc demonstration on Dec 7. Debugging and testing continues. Updated Alexa demo script.
 
 **week 13 Nov26-Dec2**
 
