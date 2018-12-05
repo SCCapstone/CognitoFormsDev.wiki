@@ -1,3 +1,7 @@
+**week 14 Dec3-9**
+
+Found and fixed bug effecting questions with fieldsubtype "Checkboxes", cleaned up comments, Pruned unnecessary branches in repo. Acquired Amazon echo spot for the demo. Testing and setting up echo spot for Poc demonstration on Dec 7. Debugging and testing continues.
+
 **week 13 Nov26-Dec2**
 
 Merged in nextQuestionIntent branch to master branch, debugging and enhancing Proof of Concept code continues. New issues have been generated for milestone 11. Presentation date slated for Dec 7. 1-4 p.m. Current progress 99%, additional testing necessary.
