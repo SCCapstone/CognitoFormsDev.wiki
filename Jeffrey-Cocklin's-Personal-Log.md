@@ -1,3 +1,7 @@
+**week 15 Dec 10-16**
+
+Provided Dr. Vidal with access to my Amazon Developer and AWS account. Amazon's 2FA blocked his login so the e-mail address associated with each account was changed to the team gmail; Dr. Vidal has since been provided access to the team gmail, and my developer accounts. He should now be able to login to the e-mail and retrieve the 2FA code needed to access the developer accounts at his leisure.
+ 
 **week 14 Dec3-9**
 
 Found and fixed bug effecting questions with fieldsubtype "Checkboxes", cleaned up comments, Pruned unnecessary branches in repo. Acquired Amazon echo spot for the demo. Testing and setting up echo spot with my Amazon dev account, for Poc demonstration on Dec 7. Debugging and testing continues. Updated Alexa demo script. Successful presentation of demo with only minor hiccups(mostly due to Alexa's speech recognition). Link to presentation slides:[Demo presentation](https://docs.google.com/presentation/d/1BGphsNkKuQ9oxqhf-rYxKHWJUYPB173fSYQooKzSFh4/edit?usp=sharing)
