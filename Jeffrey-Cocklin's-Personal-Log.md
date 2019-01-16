@@ -1,3 +1,11 @@
+**Week 1 Jan 14-20**
+
+Experimenting with ways to integrate free-form data into the alexa skill. Welcomed new teammate to discord, and invited them on slack. 
+
+**CSCE 492 begins**
+
+**CSCE 490 ends**
+
 **week 15 Dec 10-16**
 
 Provided Dr. Vidal with access to my Amazon Developer and AWS account. Amazon's 2FA blocked his login so the e-mail address associated with each account was changed to the team gmail; Dr. Vidal has since been provided access to the team gmail, and my developer accounts. He should now be able to login to the e-mail and retrieve the 2FA code needed to access the developer accounts at his leisure. Preparing for final exams.
