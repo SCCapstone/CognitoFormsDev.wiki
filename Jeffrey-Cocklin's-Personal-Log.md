@@ -1,6 +1,6 @@
 **Week 1 Jan 14-20**
 
-Experimenting with ways to integrate free-form data into the alexa skill. Welcomed new teammate to discord, and invited them on slack. 
+Experimenting with ways to integrate free-form data into the Alexa skill. Welcomed new teammate to discord, and invited them on slack. Researching Jasmine framework for unit testing. 
 
 **CSCE 492 begins**
 
