@@ -1,6 +1,6 @@
 **Week 1 Jan 14-20**
 
-Experimenting with ways to integrate free-form data into the Alexa skill. Welcomed new teammate to discord, and invited them on slack. Researching Jasmine framework for unit testing. 
+Experimenting with ways to integrate free-form data into the Alexa skill. Welcomed new teammate to discord, and invited them on slack. Researching Jasmine framework for unit testing.Research into Jasmine framework has ended, due to lack of up to date tutorials and documentation. Researching Jovo framework, it looks promising, and more importantly up to date.
 
 **CSCE 492 begins**
 
