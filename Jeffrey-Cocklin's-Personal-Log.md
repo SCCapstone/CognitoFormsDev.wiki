@@ -1,6 +1,10 @@
+**week 2 Jan 21-27**
+
+Researching Jovo framework, it looks promising. Research into Jovo ended; while jovo did look promising it, broke stable code. Solution to free form data found using Amazon.searchQuery slot, Unit testing solution found using npm tools.
+
 **Week 1 Jan 14-20**
 
-Experimenting with ways to integrate free-form data into the Alexa skill. Welcomed new teammate to discord, and invited them on slack. Researching Jasmine framework for unit testing.Research into Jasmine framework has ended, due to lack of up to date tutorials and sparse information on Alexa unit testing. Researching Jovo framework, it looks promising. Research into Jovo ended; while jovo did look promising it, broke stable code. Solution to free form data found using Amazon.searchQuery slot, Unit testing solution found using npm tools.
+Experimenting with ways to integrate free-form data into the Alexa skill. Welcomed new teammate to discord, and invited them on slack. Researching Jasmine framework for unit testing.Research into Jasmine framework has ended, due to lack of up to date tutorials and sparse information on Alexa unit testing. 
 
 **CSCE 492 begins**
 
