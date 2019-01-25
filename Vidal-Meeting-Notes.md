@@ -6,6 +6,7 @@ Read:
 
 - [Test Your Skill | Developer Console](https://developer.amazon.com/docs/devconsole/test-your-skill.html)
 - [Functional Testing for a Custom Skill | Custom Skills](https://developer.amazon.com/docs/custom-skills/functional-testing-for-a-custom-skill.html)
+- For behavioral testing I found [botium](https://www.botium.at/) It lets you write scripts to test your conversations. Use it.
 
 For next meeting:
 - Add Beta Issues, we want a complex enough program.
