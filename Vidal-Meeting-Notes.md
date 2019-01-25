@@ -1,3 +1,17 @@
+### Jan 25, 2019
+- Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
+- Jacob Meisten [@jmeisten](https://github.com/jmeisten)  Interview
+
+Read:
+
+- [Test Your Skill | Developer Console](https://developer.amazon.com/docs/devconsole/test-your-skill.html)
+- [Functional Testing for a Custom Skill | Custom Skills](https://developer.amazon.com/docs/custom-skills/functional-testing-for-a-custom-skill.html)
+
+For next meeting:
+- Add Beta Issues, we want a complex enough program.
+- demo
+
+
 ### Nov 29, 2018
 Did not attend:
 - Jacob Meisten [@jmeisten](https://github.com/jmeisten)
@@ -106,7 +120,9 @@ For our next meeting:
 # Members
 
 - Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
-- Jacob Meisten [@jmeisten](https://github.com/jmeisten)
-- Jaret Kiser [@jaretmkiser](https://github.com/jaretmkiser)
-- Nicholas Belegrinos [@belegrin](https://github.com/belegrin)
+- Jacob Meisten [@jmeisten](https://github.com/jmeisten) 
 - Jeffrey Cocklin [@tjcocklin](https://github.com/tjcocklin)
+- Kassidy Block [@kblock97] (https://github.com/kblock97)
+
+- Jaret Kiser [@jaretmkiser](https://github.com/jaretmkiser) - 490 only
+- Nicholas Belegrinos [@belegrin](https://github.com/belegrin) - 490 only
