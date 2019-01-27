@@ -1,6 +1,6 @@
 **week 2 Jan 21-27**
 
-Researching Jovo framework, it looks promising. Research into Jovo ended; while jovo did look promising it, broke stable code. Solution to free form data found using Amazon.searchQuery slot, Unit testing solution found using npm tools.
+Researching Jovo framework, it looks promising. Research into Jovo ended; while jovo did look promising it, broke stable code. Solution to free form data found using Amazon.searchQuery slot, Unit testing solution found using npm tools. Looked into botium chatbot tools, as suggested by Dr. Vidal. botium failed to establish a contact after sign up for trial version, and installation guide of botium using npm tools lead to errors.
 
 **Week 1 Jan 14-20**
 
