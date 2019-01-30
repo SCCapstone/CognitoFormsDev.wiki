@@ -4,7 +4,7 @@ Logs
 * [Jaret Kiser](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jaret-Kiser's-Personal-Log)
 * [Jeffrey Cocklin](https://github.com/SCCapstone/CognitoFormsDev/wiki/Jeffrey-Cocklin's-Personal-Log)
 * [Nicholas Belegrinos](https://github.com/SCCapstone/CognitoFormsDev/wiki/Nicholas'-Belegrinos-Personal-Log)
-* [Kassidy Block] (https://github.com/SCCapstone/CognitoFormsDev/wiki/Kassidy-Block-Personal-Log)
+* [Kassidy Block](https://github.com/SCCapstone/CognitoFormsDev/wiki/Kassidy-Block-Personal-Log)
 
 Milestone 6
 * [Detailed Design](https://github.com/SCCapstone/CognitoFormsDev/wiki/Detailed-Design)
