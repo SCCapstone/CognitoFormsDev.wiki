@@ -1,6 +1,6 @@
 **week 3 Jan 28-Feb 3**
 
-Completed research into unit testing, settling on using npm tools. Created tutorial on how to make and run tests,created 3 unit tests and one behavioral test. Assigned other teammates to make additional tests.Updated master branch to reflect changes made to the Alexa skill,and READMEs concerning test usage. Met in capstone lab with new teammate Kassidy, to help set up the Alexa skill in her Amazon dev accounts. 
+Completed research into unit testing, settling on using npm tools. Created tutorial on how to make and run tests,created 3 unit tests and one behavioral test. Assigned other teammates to make additional tests.Updated master branch to reflect changes made to the Alexa skill, and READMEs concerning test usage. Met in capstone lab with new teammate Kassidy, to help set up the Alexa skill in her Amazon dev accounts. 
 
 
 **week 2 Jan 21-27**
