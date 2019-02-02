@@ -1,3 +1,14 @@
+# Milestone 12
+
+## Week 15: Jan 26th - Feb 1st
+* Did nothing
+
+## Week 16: Jan 19th - 25th
+* Did nothing
+
+## Week 15: Jan 14th - 18th
+* Did nothing
+
 # Milestone 10
 
 ### Week 14: Dec 1st - Dec 7th
