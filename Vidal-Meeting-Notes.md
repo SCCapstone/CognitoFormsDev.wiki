@@ -1,3 +1,19 @@
+### Feb 8, 2019
+- Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
+
+Demo: added new question types: ratings scale (like the google grid), date and time. Can give free-form answer (no option 1, option 2..)
+
+Test: looks good.
+
+Exmaple app: wunderlist alexa app.
+
+Add Beta Issues:
+- Support Free-from text question types
+- [#66](../issues/66) is List forms, preferably also visual
+- Conversational: minimize the "tell cognito forms"
+- Alexa tells users how many questions left.
+
+
 ### Jan 25, 2019
 - Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
 - Jacob Meisten [@jmeisten](https://github.com/jmeisten)  Interview
