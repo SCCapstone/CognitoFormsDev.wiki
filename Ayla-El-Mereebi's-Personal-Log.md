@@ -1,5 +1,8 @@
 # Milestone 12
 
+## Week 16: Feb 2nd - 8th
+* Worked on and finished my issue with making a unit test for answerIntent() method
+
 ## Week 15: Jan 26th - Feb 1st
 * Did nothing
 
