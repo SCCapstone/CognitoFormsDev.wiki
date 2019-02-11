@@ -1,6 +1,6 @@
 **week 4 Feb 4-10**
 
-Configuring Alexa skill to handle time, date, and rating scale fields on a cognito form. Adding module, Cog.js , with static helper methods to declutter the main file, index.js.
+Configuring Alexa skill to handle time, date, and rating scale fields on a cognito form. Adding module, Cog.js , with static helper methods to declutter the main file, index.js. Updated model with skipIntent, added feature to list the available forms, added feature to report remaining questions, and added USAddress field compatability. added new branch.
 
 **week 3 Jan 28-Feb 3**
 
