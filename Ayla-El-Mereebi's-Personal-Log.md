@@ -1,3 +1,9 @@
+# Milestone 13
+
+## Week 17: Feb 9th - 15th
+* Started remaking my Alexa and Lambda environments to be able to efficiently test and edit our code in the future.
+* Started research on how to make Alexa conversations flow better 
+
 # Milestone 12
 
 ## Week 16: Feb 2nd - 8th
