@@ -1,3 +1,5 @@
+# Feb 15
+Did some research into conversationality
 # Feb 1
 Started to work on Repeat Answers with Cascading Options
 # Nov 23
