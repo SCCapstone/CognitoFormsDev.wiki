@@ -1,3 +1,5 @@
+# Feb22
+Met with client and set goals for skill. Unable to make it to meeting with Vidal due to Interview
 # Feb 15
 Did some research into conversationality
 # Feb 1
