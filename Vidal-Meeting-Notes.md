@@ -1,3 +1,28 @@
+### Feb 22, 2019
+- Jacob Meisten [@jmeisten](https://github.com/jmeisten) -- interview
+
+Can do free-form answers
+alexa can tell how many questions are left
+list forms
+question types of address and name
+
+Met with client, add:
+- checkbox question type
+- can recognize that what the user said is not one of the checkboxes' text
+
+Beta issues approved:
+
+[#58 Code home cards for cognito skill](../issues/58)  
+[#39 Find ways to minimize the use of the Invocation phrase "[ask | tell ] cognito"](../issues/39)  
+[#70 Cognito Feature Request: Implement a means of giving multiple answers for Checkbox questions](../issues/70)  
+[#69 Cognito Feature Request: Validate checkbox answers](../issues/69)  
+[#67 Alexa tells users how many questions are left](../issues/67)  
+[#66 Have alexa list the available forms when skill launched](../issues/66)  
+
+Ask Ryan to get me a DOT so the team can put it in.
+
+For Beta team will put app in Alexa DOT.
+
 ### Feb 8, 2019
 - Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
 
