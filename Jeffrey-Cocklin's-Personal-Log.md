@@ -1,3 +1,11 @@
+**week 6 Feb 17-24**
+
+Meet with client to ask for additional features. Client requested a means of validating checkbox questions, submitting multiple answers for checkbox questions, and a decrease in the number of prompts. Updated launch event, and nextQuestionIntent to support homecards.
+
+**week 5 Feb 11-17**
+
+Configured Alexa skill to handle Name fields. Fixed bug with submitIntent, added two properties to ansObject. Updated the README.
+
 **week 4 Feb 4-10**
 
 Configuring Alexa skill to handle time, date, and rating scale fields on a cognito form. Adding module, Cog.js , with static helper methods to declutter the main file, index.js. Updated model with skipIntent, added feature to list the available forms, added feature to report remaining questions, and added USAddress field compatability. added new branch.
