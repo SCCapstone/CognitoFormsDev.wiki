@@ -1,3 +1,5 @@
+# March 1
+Internet on my machine unavailable couldn't assist 
 # Feb22
 Met with client and set goals for skill. Unable to make it to meeting with Vidal due to Interview
 # Feb 15
