@@ -1,3 +1,8 @@
+**week 7 Feb 25-3**
+
+Implemented client requests, created instructions for making home cards, assigned everyone an intent to make homecards for. Testing, and preparing for beta release milestone.
+
+
 **week 6 Feb 17-24**
 
 Meet with client to ask for additional features. Client requested a means of validating checkbox questions, submitting multiple answers for checkbox questions, and a decrease in the number of prompts. Updated launch event, and nextQuestionIntent to support homecards.
