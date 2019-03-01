@@ -1,5 +1,12 @@
 # Milestone 13
 
+## Week 19: Feb 23rd - March 2nd
+* Started work on making homecards for the submitFormIntent
+* Still trying to remake my Alexa and Lambda environments
+
+## Week 18: Feb 16th - 22nd
+* Still trying to remake my Alexa and Lambda environments
+
 ## Week 17: Feb 9th - 15th
 * Started remaking my Alexa and Lambda environments to be able to efficiently test and edit our code in the future.
 * Started research on how to make Alexa conversations flow better 
