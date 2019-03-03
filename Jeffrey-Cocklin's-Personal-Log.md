@@ -1,6 +1,6 @@
 **week 7 Feb 25-3**
 
-Implemented client requests, created instructions for making home cards, assigned everyone an intent to make homecards for. Testing, and preparing for beta release milestone.
+Implemented client requests, created instructions for making home cards, assigned everyone an intent to make homecards for. Testing, and preparing for beta release milestone. Pulled in all homecard branches to master branch, continued debugging and readying testing instructions.
 
 
 **week 6 Feb 17-24**
