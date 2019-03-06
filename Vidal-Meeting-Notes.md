@@ -1,3 +1,7 @@
+### Mar 5, 2019 -- for next meeting
+
+As I have mentioned before, this program is very very simple. We are looking at [about 1000 LOC](https://github.com/SCCapstone/CognitoFormsDev/blob/master/cognito_form/lambda/us-east-1_cognito-skill/index.js) for 4 people. Projects in this class have about 10 times that or more.
+
 ### Feb 22, 2019
 - Jacob Meisten [@jmeisten](https://github.com/jmeisten) -- interview
 
