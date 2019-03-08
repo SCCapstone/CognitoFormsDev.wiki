@@ -1,3 +1,13 @@
+### Mar 8, 2019
+- Jeffrey Cocklin [@tjcocklin](https://github.com/tjcocklin)
+- Kassidy Block [@kblock97] (https://github.com/kblock97)
+
+We can test with Alexa phone app, but we need to login using the developer account.
+
+RC1:
+- will add visual cards: list of surveys, questions (multiple choice especially), repeat answers
+- "list surveys" command
+
 ### Mar 5, 2019 -- for next meeting
 
 As I have mentioned before, this program is very very simple. We are looking at [about 1000 LOC](https://github.com/SCCapstone/CognitoFormsDev/blob/master/cognito_form/lambda/us-east-1_cognito-skill/index.js) for 4 people. Projects in this class have about 10 times that or more.
