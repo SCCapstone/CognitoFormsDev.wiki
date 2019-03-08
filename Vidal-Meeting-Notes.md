@@ -2,11 +2,12 @@
 - Jeffrey Cocklin [@tjcocklin](https://github.com/tjcocklin)
 - Kassidy Block [@kblock97] (https://github.com/kblock97)
 
-We can test with Alexa phone app, but we need to login using the developer account.
+We can test with Alexa phone app to see the visual parts of it, but we need to login using the developer account.
 
 RC1:
 - will add visual cards: list of surveys, questions (multiple choice especially), repeat answers
 - "list surveys" command
+- Release Notes specify how to get the alexa app to use the cognito app.
 
 ### Mar 5, 2019 -- for next meeting
 
