@@ -1,6 +1,11 @@
 # Milestone 13
 
-## Week 19: Feb 23rd - March 2nd
+## Week 20: March 2nd - 8th
+* Finished fixing my Alexa Developer and Lambda environments; can now run and test code as needed on my end
+* Finished making homecards for the submitFormIntent
+* Updated the README.txt to provide further detailed instructions on how to run through specific forms we have available
+
+## Week 19: Feb 23rd - March 1nd
 * Started work on making homecards for the submitFormIntent
 * Still trying to remake my Alexa and Lambda environments
 
