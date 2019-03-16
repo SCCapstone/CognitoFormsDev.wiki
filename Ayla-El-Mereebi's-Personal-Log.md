@@ -5,7 +5,7 @@
 
 
 ## -------------------------------------------------------------------------
-# Milestone 13
+# _Milestone 13_
 
 
 ### Week 20: March 2nd - 8th
@@ -25,7 +25,7 @@
 * Started research on how to make Alexa conversations flow better 
 
 ## -------------------------------------------------------------------------
-# Milestone 12
+# _Milestone 12_
 
 ### Week 16: Feb 2nd - 8th
 * Worked on and finished my issue with making a unit test for answerIntent() method
@@ -40,7 +40,7 @@
 * Did nothing
 
 ## -------------------------------------------------------------------------
-# Milestone 10
+# _Milestone 10_
 
 ### Week 14: Dec 1st - Dec 7th
 * Presented Demo for POC
@@ -59,7 +59,7 @@
 * Did nothing
 
 ## -------------------------------------------------------------------------
-# Milestone 9
+# _Milestone 9_
 ### Week 9: Oct 27th - Nov 2rd
 * Finished Source Control milestone
 
@@ -67,24 +67,24 @@
 * Started work on figuring out how to complete Source Control milestone
 
 ## -------------------------------------------------------------------------
-# Milestone 3
+# _Milestone 3_
 ### Week 7: Oct 13th - 19th
 * Finished and demoed an Alexa skill for Milestone 3
 
 ## -------------------------------------------------------------------------
-# Milestone 7
+# _Milestone 7_
 ### Week 6: Oct 6th - Oct 12th
 * Continued work on demo 
 * My personal repo: [m3-aylapaz](https://github.com/SCCapstone/m3-aylapaz)
 
 ## -------------------------------------------------------------------------
-# Milestone 6
+# _Milestone 6_
 ### Week 5: Sept 29th - Oct 5th
 * Researched how to integrate GitLab with our GitHub, but concluded that after finding out about the complexity of the integration, decided that it would prove more trouble than it's worth. Thus, we will only be utilizing GitHub as of now for all our issue creations, wiki, etc.
 * Started research on making a Google Assistant demo for M6.
 
 ## -------------------------------------------------------------------------
-# Milestone 5
+# _Milestone 5_
 ### Week 4: Sept 22nd - 28th
 * Finished research about Swagger Editor and Trello and presented findings to team
 * Submitted a rough draft of a design/flow chart of how our project would work
@@ -92,7 +92,7 @@
 * Added client to our Discord server
 
 ## -------------------------------------------------------------------------
-# Milestones 1 - 4
+# _Milestones 1 - 4_
 
 ### Week 3: Sept 15th - 21st
 * Finished Namjoon Kim persona and closed Milestone 4 after the other 2 personas were finished
