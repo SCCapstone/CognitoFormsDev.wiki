@@ -1,8 +1,16 @@
-**week 8 Feb 3-10**
+**week 10 March 18-24**
+
+Work continues on debugging, and adding a bonus feature to the Alexa skill. Published a wontfix on the field types that will not be implemented in the skill due to clients request, time constraints, and Alexa capabilities. 
+
+**week 9 March 11-17**
+
+Spring break, continued work on bug fixes, implemented new dialogue so the users doesn't have to say next to advance the question.
+
+**week 8 March 3-10**
 
 Recieved list of bugs and enhancements from Dr. Vidal. Assigned some bugs to the group, and myself. Working on bug fixes and adding more fieldtypes to the skill. Was unable to attend 3/8/2019 Vidal meeting, due to unexpected sickness.
 
-**week 7 Feb 25-3**
+**week 7 Feb 25- March 3**
 
 Implemented client requests, created instructions for making home cards, assigned everyone an intent to make homecards for. Testing, and preparing for beta release milestone. Pulled in all homecard branches to master branch, continued debugging and readying testing instructions.
 
