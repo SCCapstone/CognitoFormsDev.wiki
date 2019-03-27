@@ -15,4 +15,14 @@ Testing milestone completed, and everything worked fine.
 Vidal Meeting on the 8th, going over the beta release milestone.
 Made the Alexa dialog more streamlined.
 Wrote code for the viusals. 
+## Forth Week: (Feb 11th-Feb 18th)
 
+## Fifth Week: (Feb 18th-Feb 25th)
+
+## Sixth Week: (Feb 25th-Mar 4th)
+
+## Seventh Week: (Mar 4th-Mar 11th)
+
+## Eighth Week: (Mar 11th-18th)
+
+## Ninth Week: (Mar 18th-25th)
