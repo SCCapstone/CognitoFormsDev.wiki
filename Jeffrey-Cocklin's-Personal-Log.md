@@ -1,3 +1,9 @@
+
+**week 11 March 25-31**
+
+Sprint to Add bonus feature and continued debugging for Milestone RC1 underway.
+
+
 **week 10 March 18-24**
 
 Work continues on debugging, and adding a bonus feature to the Alexa skill. Published a wontfix on the field types that will not be implemented in the skill due to clients request, time constraints, and Alexa capabilities. 
@@ -8,7 +14,7 @@ Spring break, continued work on bug fixes, implemented new dialogue so the users
 
 **week 8 March 3-10**
 
-Recieved list of bugs and enhancements from Dr. Vidal. Assigned some bugs to the group, and myself. Working on bug fixes and adding more fieldtypes to the skill. Was unable to attend 3/8/2019 Vidal meeting, due to unexpected sickness.
+Received list of bugs and enhancements from Dr. Vidal. Assigned some bugs to the group, and myself. Working on bug fixes and adding more fieldtypes to the skill. Was unable to attend 3/8/2019 Vidal meeting, due to unexpected sickness.
 
 **week 7 Feb 25- March 3**
 
