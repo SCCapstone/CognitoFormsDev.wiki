@@ -1,3 +1,17 @@
+### Mar 29, 2019
+Did not attend:
+- Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
+- Jacob Meisten [@jmeisten](https://github.com/jmeisten) 
+
+Demo
+
+TODO:
+- Add Issues below to Issues for RC1
+- Add Bonus feature: advertising for Cognito to RC1
+
+
+
+
 ### Mar 8, 2019
 - Jeffrey Cocklin [@tjcocklin](https://github.com/tjcocklin)
 - Kassidy Block [@kblock97] (https://github.com/kblock97)
