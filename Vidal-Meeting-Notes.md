@@ -8,8 +8,7 @@ Demo
 TODO:
 - Add Issues below to Issues for RC1
 - Add Bonus feature: advertising for Cognito to RC1
-
-
+- when done adding issues then @-mention me so I can approve
 
 
 ### Mar 8, 2019
