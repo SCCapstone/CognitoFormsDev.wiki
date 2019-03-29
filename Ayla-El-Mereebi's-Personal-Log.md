@@ -1,10 +1,10 @@
 # _Milestone 14_
 
 ### Week 23: March 23rd - 29th
-*
+* Analyzed our current code and am currently looking into ways to improve/enhance the user's experience
 
 ### Week 22: March 16th - 22nd
-* 
+* Did some research
 
 ### Week 21: March 9th - 15th
 * Spring Break; did nothing
