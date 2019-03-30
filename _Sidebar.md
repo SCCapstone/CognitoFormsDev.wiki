@@ -25,7 +25,7 @@ Rough Drafts
 * [Rough Draft #5 - Jake M.](https://github.com/SCCapstone/CognitoFormsDev/wiki/Example-converstion)
 
 Testing
-*[Testing instructions](https://github.com/SCCapstone/CognitoFormsDev/wiki/Testing-instructions)
+* [Testing instructions](https://github.com/SCCapstone/CognitoFormsDev/wiki/Testing-instructions)
 
 Vidal Meeting Notes
 * [Vidal Mtg Nts](https://github.com/SCCapstone/CognitoFormsDev/wiki/Vidal-Meeting-Notes)
