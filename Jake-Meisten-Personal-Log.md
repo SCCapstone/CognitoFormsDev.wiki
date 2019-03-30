@@ -1,3 +1,5 @@
+# March 29th
+Worked on Quality of life for answering questions
 # March 1
 Internet on my machine unavailable couldn't assist 
 # Feb22
