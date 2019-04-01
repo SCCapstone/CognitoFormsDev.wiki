@@ -1,3 +1,13 @@
+### Apr 1, 2019
+
+RC1 Issues approved:
+
+[#96 Issues added to RC1](../issues/96)  
+[#95 Add visual cards ](../issues/95)  
+[#94 List survey command](../issues/94)  
+[#93 Bonus Feature](../issues/93)  
+
+
 ### Mar 29, 2019
 Did not attend:
 - Ayla El-Mereebi [@aylapaz](https://github.com/aylapaz)
