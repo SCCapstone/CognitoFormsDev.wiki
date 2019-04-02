@@ -26,7 +26,7 @@ It is also recommended that you view the home card output on:
 
 alexa.amazon.com
 
-**note: the most recent card generated appears the top of the home screen
+### **note: the most recent card generated appears the top of the home screen.
 
 To view the submitted forms navigate to:
 
@@ -41,7 +41,9 @@ password: S1nkorcode
 
 Forms available to test: Multichoice, RTD, Curreny, Number, States
 
-**note you can log into cognitoforms.com and create your own forms, but see: [issue #92](https://github.com/SCCapstone/CognitoFormsDev/issues/92) for fields that will not be supported.
+### **note: before starting a new form you must end the current session, with the "end session" command
+
+### **note: you can log into cognitoforms.com and create your own forms, but see: [issue #92](https://github.com/SCCapstone/CognitoFormsDev/issues/92) for fields that will not be supported.
 
 ## Alexa scripts
 
