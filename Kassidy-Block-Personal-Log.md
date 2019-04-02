@@ -14,15 +14,18 @@ Testing milestone completed, and everything worked fine.
 ## Third Week: (Feb 4th-Feb 11th)
 Vidal Meeting on the 8th, going over the beta release milestone.
 Made the Alexa dialog more streamlined.
-Wrote code for the viusals. 
+Wrote code for the visuals. 
 ## Forth Week: (Feb 11th-Feb 18th)
-
+Worked on bug tests and got ready for beta release.
+Home-Cards were starting to be implemented.
 ## Fifth Week: (Feb 18th-Feb 25th)
-
+Home-cards are implemented.
+Small bug fixes and testing is done.
 ## Sixth Week: (Feb 25th-Mar 4th)
-
+Small bug fixes. Not a lot to do.
 ## Seventh Week: (Mar 4th-Mar 11th)
-
+Small bug fixes.
 ## Eighth Week: (Mar 11th-18th)
-
+Spring break, no computer.
 ## Ninth Week: (Mar 18th-25th)
+Working on the RC1 miletone.
