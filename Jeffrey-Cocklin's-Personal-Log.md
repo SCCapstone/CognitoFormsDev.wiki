@@ -1,3 +1,7 @@
+**week 12 April 1-7**
+
+Testing on bonus features complete. Re-applying skill for certification to Amazon after corrections were made. Updating wiki with test instructions. Updating Alexa test Scripts. Assigned two team members to the webpage development.
+
 
 **week 11 March 25-31**
 
