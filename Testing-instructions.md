@@ -16,7 +16,7 @@ The skill can be tested, via the echo dot, by saying "Alexa, start cognito forms
 
 developer.amazon.com
 
-Using the test environment
+## Using the test environment
 
 Once logged onto developer.amazon.com, navigate to Alexa-> Alexa skill kit-> cognito form->Test
 
@@ -26,7 +26,7 @@ It is also recommended that you view the home card output on:
 
 alexa.amazon.com
 
-### **note: the most recent card generated appears the top of the home screen.
+### **note: the most recent card generated appears the at the top of the home screen, while older cards are shifted downward.
 
 To view the submitted forms navigate to:
 
