@@ -1,5 +1,10 @@
 # _Milestone 14_
 
+### Week 24: March 30th - April 5th
+* Worked on Cognito Forms Dev website
+* Fixed README.md to be more streamlined and readable for instructions on how to download and test our code/project
+* Researched and implemented helper functions
+
 ### Week 23: March 23rd - 29th
 * Analyzed our current code and am currently looking into ways to improve/enhance the user's experience
 
