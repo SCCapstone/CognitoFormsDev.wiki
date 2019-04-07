@@ -1,3 +1,22 @@
+## Device configuration
+
+In order to use the provided Amazon echo dot devices, you will need to connect them to the local wifi.
+To do so navigate to Alexa.amazon.com and login with the credentials provided under Amazon testing environment, alternatively you can use your own amazon credentials. Use the following steps to setup the devices wifi:
+
+1. select settings tab 
+
+2. select the appropriate device's name
+
+3. select "Update Wifi" and follow the prompts.
+
+## Alexa skill Installation instruction
+
+### **note: The Amazon devices provided to the testers come pre-installed with the Alexa skill.
+
+Navigate to Alexa.amazon.com, and sign in using the Amazon credentials listed under Amazon testing environments, or use your own amazon credentials if applicable.
+
+Select skill tab on the left handside of your screen, and enter "cognito form RC1" into the search bar at the top of the screen. Click on the result named "cognito form RC1" and enable the skill. Accept the permission, and the skill will now be ready for testing.
+
 ## Amazon two factor requests
 
 Occasionally Amazon requests you authenticate using an e-mail. Use the following mail.com e-mail credentials:
