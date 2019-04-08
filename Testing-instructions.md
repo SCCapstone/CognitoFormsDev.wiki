@@ -17,6 +17,8 @@ Navigate to Alexa.amazon.com, and sign in using the Amazon credentials listed un
 
 Select skill tab on the left handside of your screen, and enter "cognito form RC1" into the search bar at the top of the screen. Click on the result named "cognito form RC1" and enable the skill. Accept the permission, and the skill will now be ready for testing.
 
+Additionally, the skill can be installed on any device that has the Amazon alexa app installed on it.
+
 ## Amazon two factor requests
 
 Occasionally Amazon requests you authenticate using an e-mail. Use the following mail.com e-mail credentials:
