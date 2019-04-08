@@ -1,6 +1,6 @@
 **week 12 April 1-7**
 
-Testing on bonus features complete. Re-applying skill for certification to Amazon after corrections were made. Updating wiki with test instructions. Updating Alexa test Scripts. Assigned two team members to the webpage development. Bonus feature has been successfully implemented. Amazon has recently informed us that our skill has passed their certification process, testing instructions are now being drafted in the wiki. The RC1 release has been published, we are now awaiting quality assurance testing from teamMuseumKiosk.
+Testing on bonus features complete. Re-applying skill for certification to Amazon after corrections were made. Updating wiki with test instructions. Updating Alexa test Scripts. Assigned two team members to the webpage development. Bonus feature has been successfully implemented. Amazon has recently informed us that our skill has passed their certification process, testing instructions are now being finalized in the wiki. The RC1 release has been published, we are now awaiting quality assurance testing from teamMuseumKiosk.
 
 
 **week 11 March 25-31**
