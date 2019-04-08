@@ -1,6 +1,6 @@
 ## Device configuration
 
-###**note: The following instructions may require you to adjust your Wifi security settings.
+### **note: The following instructions may require you to adjust your Wifi security settings.
 
 In order to use the provided Amazon echo dot devices, you will need to connect them to the local Wifi.
 To do so navigate to Alexa.amazon.com and login with the credentials provided under Amazon testing environment, alternatively you can use your own amazon credentials. Use the following steps to setup the devices wifi:
