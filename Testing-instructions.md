@@ -1,3 +1,8 @@
+## Device testing
+
+Two Amazon echo dots have been reserved for quality assurance testing. If you wish to use one of these devices please request it from Dr. Vidal. 
+
+
 ## Device configuration
 
 ### **note: The following instructions may require you to adjust your Wifi security settings.
