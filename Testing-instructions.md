@@ -16,7 +16,7 @@ To do so navigate to Alexa.amazon.com and login with the credentials provided un
 
 3. select "Update Wifi" and follow the prompts.
 
-## Alexa skill Installation instruction
+## Alexa skill Installation instructions
 
 ### **note: The Amazon devices provided to the testers come pre-installed with the Alexa skill.
 
