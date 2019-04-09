@@ -1,6 +1,6 @@
 ## Device testing
 
-Two Amazon echo dots have been reserved for quality assurance testing. If you wish to use one of these devices please request it from Dr. Vidal. 
+Two Amazon echo dots have been reserved for quality assurance testing for both TAs and teamMuseumKiosk. If you wish to use one of these devices please request it from Dr. Vidal. 
 
 
 ## Device configuration
