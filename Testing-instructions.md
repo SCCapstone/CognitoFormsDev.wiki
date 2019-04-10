@@ -50,7 +50,7 @@ Once logged onto developer.amazon.com, navigate to Alexa-> Alexa skill kit-> cog
 
 Type the command "start cognito forms" in the user input box and hit enter to invoke the skill.
 
-It is also recommended that you view the visual card output on Alexa.amazon.com or your devices Alexa app, because visual cards displayed on Developer.amazon.com Test simulator behave inconsistently for unknown reasons as demonstrated with another skill here:
+It is also recommended that you view the visual card output on Alexa.amazon.com or your device's Alexa app, because visual cards displayed on Developer.amazon.com Test simulator behave inconsistently for unknown reasons as demonstrated with another skill here:
 
 https://github.com/SCCapstone/CognitoFormsDev/issues/112
 
