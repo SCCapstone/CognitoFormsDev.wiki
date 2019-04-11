@@ -86,3 +86,7 @@ Skill README
 For more information on how to use the skill consult the skill README here:
 
 https://github.com/SCCapstone/CognitoFormsDev/blob/master/cognito_form/README.txt
+
+## Active bug fixes
+
+To test the skill, after bug fixes have been released see: [issue 118](https://github.com/SCCapstone/CognitoFormsDev/issues/118)
