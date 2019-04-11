@@ -89,4 +89,4 @@ https://github.com/SCCapstone/CognitoFormsDev/blob/master/cognito_form/README.tx
 
 ## Active bug fixes
 
-To test the skill, after bug fixes have been released see: [issue 118](https://github.com/SCCapstone/CognitoFormsDev/issues/118)
+To test the skill, after bug fixes have been applied see: [issue 118](https://github.com/SCCapstone/CognitoFormsDev/issues/118)
