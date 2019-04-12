@@ -1,3 +1,10 @@
+### Apr 12, 2019
+
+Amazon has approved alexa.
+
+One can go to alexa.amazon.com and install the "Cognito Forms Skill RC1" this would install it in my echo.
+
+
 ### Apr 1, 2019
 
 RC1 Issues approved:
