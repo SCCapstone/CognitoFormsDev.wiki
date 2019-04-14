@@ -1,6 +1,6 @@
 **week 13 Arpil 8-14**
 
-Notified Dr. Vidal that the Amazon echo dots with the Alexa skill installed, has been placed in his mailbox. Notified Client that the skill is now available for download using the Alexa app. Worked on bug fixes suggested by Dr. Vidal, and updated testing instruction. Created qa label and closed issue #119.Contacted team DJ-VJ and requested a user guide for step by step instructions.
+Notified Dr. Vidal that the Amazon echo dots with the Alexa skill installed, has been placed in his mailbox. Notified Client that the skill is now available for download using the Alexa app. Worked on bug fixes suggested by Dr. Vidal, and updated testing instruction. Created qa label and closed issue #119. Contacted team DJ-VJ and requested a user guide for step by step instructions.
 
 
 **week 12 April 1-7**
