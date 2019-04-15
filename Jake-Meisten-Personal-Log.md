@@ -1,3 +1,5 @@
+# April 12th
+Met with vidal. Due to tests couldnt work on much
 # March 29th
 Worked on Quality of life for answering questions
 # March 1
