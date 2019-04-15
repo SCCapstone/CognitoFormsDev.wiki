@@ -1,5 +1,8 @@
 # _Milestone 14_
 
+### Week 25: April 6th - April 12th
+* Started looking into testing DJ VJ app
+
 ### Week 24: March 30th - April 5th
 * Worked on Cognito Forms Dev website
 * Fixed README.md to be more streamlined and readable for instructions on how to download and test our code/project
