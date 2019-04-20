@@ -1,4 +1,9 @@
-# _Milestone 14_
+# _Milestone 15: Quality Assurance_
+
+## Week 26: April 13th - 19th
+* Further attempts were made to download DJ-VJ's code and run it on my computer, but unable to because of weird errors in getting the required libraries on my virtual machine
+
+# _Milestone 14: RC1 Release_
 
 ### Week 25: April 6th - April 12th
 * Started looking into testing DJ VJ app
