@@ -1,7 +1,6 @@
 **week 14 April 15-21**
 
-Worked on qua issues provided by TeamMuseumKiosk closed issues #119, #122, #123, #124, and #125. Talked to team about additional things needed work website and Video. Jake volunteered to make a demo video and add 3 screenshots to website.
-Further attempts to provide qa issues for team DJ-VJ have ended due to being unable to run the project, see qa issue #174.
+Worked on qua issues provided by TeamMuseumKiosk closed issues #119, #122, #123, #124, and #125. Talked to team about additional things needed work website and Video, formally assigned in issue #121. Jake volunteered to make a demo video and add 3 screenshots to website. Further attempts to provide qa issues for team DJ-VJ have ended due to being unable to run the project, see qa issue #174.
 
 **week 13 Arpil 8-14**
 
