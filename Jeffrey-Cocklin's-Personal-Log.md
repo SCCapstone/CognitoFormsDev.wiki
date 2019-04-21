@@ -1,3 +1,7 @@
+**week 14 April 15-21**
+
+Worked on qua issues provided by TeamMuseumKiosk closed issues #119, #122, #123, #124, and #125. Talked to team about additional things needed work website and Video. Jake volunteered to make a demo video and add 3 screenshots to website.
+
 **week 13 Arpil 8-14**
 
 Notified Dr. Vidal that the Amazon echo dots with the Alexa skill installed, has been placed in his mailbox. Notified Client that the skill is now available for download using the Alexa app. Worked on bug fixes suggested by Dr. Vidal, and updated testing instruction. Created qa label and closed issue #119. Contacted team DJ-VJ and requested a user guide for step by step instructions.
