@@ -1,4 +1,4 @@
-# _Milestone 16: Video and Website
+# _Milestone 16: Video and Website_
 
 ## Week 27: April 20th - 26th
 * Started work with Jake on getting the website up and running as well as the video to demonstrate how to use it
