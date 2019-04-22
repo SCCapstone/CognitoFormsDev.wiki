@@ -1,6 +1,7 @@
 # _Milestone 15: Quality Assurance_
 
 ## Week 27: April 20th - 26th
+* Started work with Jake on getting the website up and running
 
 ## Week 26: April 13th - 19th
 * Further attempts were made to download DJ-VJ's code and run it on my computer, but unable to because of weird errors in getting the required libraries on my virtual machine
