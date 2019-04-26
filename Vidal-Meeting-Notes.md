@@ -1,3 +1,8 @@
+### Apr 26, 2019
+
+Working on presentation.
+
+
 ### Apr 12, 2019
 
 Amazon has approved alexa.
