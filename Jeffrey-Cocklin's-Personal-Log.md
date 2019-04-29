@@ -1,3 +1,7 @@
+**week 15 April 22-28**
+
+Created unit test for yesIntent. Helped update website assets (screenshots and video). Assigned team members with creating more unit tests. Updated Presentation slides, script, and Alexa demo script. Created new form for presentation demo. Drafted the final release. Updated testing instructions. Updated client about the newest release of the skill. Submitted form for Amazon certification. Certification from Amazon has been granted. Preparing for Finals and presentation.
+
 **week 14 April 15-21**
 
 Worked on qua issues provided by TeamMuseumKiosk closed issues #119, #122, #123, #124, and #125. Talked to team about additional things needed work website and Video, formally assigned in issue #121. Jake volunteered to make a demo video and add 3 screenshots to website. Further attempts to provide qa issues for team DJ-VJ have ended due to being unable to run the project, see qa issue #174.
