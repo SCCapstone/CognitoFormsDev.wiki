@@ -1,6 +1,12 @@
 ## Device testing
 
-Two Amazon echo dots have been reserved for quality assurance testing for both TAs and teamMuseumKiosk. If you wish to use one of these devices please request it from Dr. Vidal. 
+Contact Ryan Austin, an inquire about Amazon echo dots available for loan.
+
+Ryan Austin         ★ Computing Infrastructure Director
+
+rmaustin@cse.sc.edu ★ Computer Science & Engineering
+
++1 803 777-4611     ★ University of South Carolina
 
 
 ## Device configuration
