@@ -55,7 +55,6 @@ It is also recommended that you view the visual card output on Alexa.amazon.com 
 https://github.com/SCCapstone/CognitoFormsDev/issues/112
 
 
-
 ### **note: the most recent card generated appears the at the top of the home screen, while older cards are shifted downward.
 
 To view the submitted forms navigate to:
@@ -71,7 +70,7 @@ password: S1nkorcode
 
 Forms available to test: Multichoice, RTD, Curreny, Number, States
 
-### **note: before starting a new form you must end the current session, with the "end session" command
+### **note: before starting a new form you must end the current session by either submitting the form, using the "end session" command, or saying "reset".
 
 ### **note: you can log into cognitoforms.com and create your own forms, but see: [issue #92](https://github.com/SCCapstone/CognitoFormsDev/issues/92) for fields that will not be supported.
 
@@ -87,6 +86,6 @@ For more information on how to use the skill consult the skill README here:
 
 https://github.com/SCCapstone/CognitoFormsDev/blob/master/cognito_form/README.txt
 
-## Active bug fixes
+## Known issues that will not be resolved 
 
-To test the skill, after bug fixes have been applied see: [issue 118](https://github.com/SCCapstone/CognitoFormsDev/issues/118)
+see issues 92, 112, 115, 116, 122, 126, 140
