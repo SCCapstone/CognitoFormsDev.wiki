@@ -40,7 +40,7 @@ Amazon credentials:
 user: scsknner@mail.com
 password: R1pvlamenc0
 
-The skill can be tested, via the echo dot, by saying "Alexa, start cognito forms"; however, it is recommended that you use the testing environment provided at:
+The skill can be tested, via the echo dot, by saying "Alexa, start cognito forms talk"; however, it is recommended that you use the testing environment provided at:
 
 developer.amazon.com
 
@@ -48,7 +48,7 @@ developer.amazon.com
 
 Once logged onto developer.amazon.com, navigate to Alexa-> Alexa skill kit-> cognito form->Test
 
-Type the command "start cognito forms" in the user input box and hit enter to invoke the skill.
+Type the command "start cognito forms talk" in the user input box and hit enter to invoke the skill.
 
 It is also recommended that you view the visual card output on Alexa.amazon.com or your device's Alexa app, because visual cards displayed on Developer.amazon.com Test simulator behave inconsistently for unknown reasons as demonstrated with another skill here:
 
