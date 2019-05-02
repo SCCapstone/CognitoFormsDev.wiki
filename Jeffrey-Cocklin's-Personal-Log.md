@@ -1,3 +1,7 @@
+**week 16 April 29- May 5**
+
+Successfully demoed the completed project on April 30, 2019. Returned the two Amazon echo dots to Ryan Austin. Awaiting final grade, while preparing for finals.
+
 **week 15 April 22-28**
 
 Created unit test for yesIntent. Helped update website assets (screenshots and video). Assigned team members with creating more unit tests. Updated Presentation slides, script, and Alexa demo script. Created new form for presentation demo. Drafted the final release. Updated testing instructions. Updated client about the newest release of the skill. Submitted form for Amazon certification. Certification from Amazon has been granted. Preparing for Finals and presentation.
