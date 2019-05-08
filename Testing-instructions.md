@@ -44,7 +44,7 @@ password: cognitoverify
 Amazon credentials:
 
 user: scsknner@mail.com
-password: R1pvlamenc0
+password:
 
 The skill can be tested, via the echo dot, by saying "Alexa, start cognito forms talk"; however, it is recommended that you use the testing environment provided at:
 
